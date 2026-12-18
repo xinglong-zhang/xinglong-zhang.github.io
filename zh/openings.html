@@ -31,44 +31,164 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "JobPosting",
-        "title": "博士后研究人员、博士生、硕士及交换生",
-        "description": "章兴龙课题组（香港中文大学）招聘博士后、博士生、硕士、本科及交换生，参与计算化学与机器学习交叉领域的研究，2025年秋季入学。",
-        "hiringOrganization": {
-          "@type": "Organization",
-          "name": "章兴龙课题组 @ 香港中文大学",
-          "url": "https://xinglong-zhang.github.io/",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "逸夫科学大楼",
-            "addressLocality": "沙田, 新界",
-            "addressRegion": "香港",
-            "addressCountry": "中国"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "inLanguage": ["en", "zh-Hans"],
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "香港中文大学",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "香港中文大学化学系",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
+            }
+          },
+          {
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "description": "香港中文大学化学系章兴龙课题组，专注于计算化学与量子化学，研究有机及有机金属催化，开发自动化工具并应用机器学习技术。",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "香港中文大学逸夫科学大楼",
+              "addressLocality": "新界沙田",
+              "addressRegion": "香港",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "章兴龙",
+            "alternateName": "Xinglong Zhang",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "校长助理教授",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/zh/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "牛津大学",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "剑桥大学",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://xinglong-zhang.github.io/zh/openings.html#webpage",
+            "url": "https://xinglong-zhang.github.io/zh/openings.html",
+            "name": "招聘启示 | 章兴龙课题组 @ 香港中文大学",
+            "inLanguage": "zh-Hans",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "章兴龙课题组招聘，香港中文大学：提供博士后、博士生、硕士、本科及交换生职位，专注于计算化学与机器学习研究，2025年秋季入学。",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/zh/openings.html#breadcrumb"
+            },
+            "about": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/zh/openings.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://xinglong-zhang.github.io/zh/index.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "招聘启示",
+                "item": "https://xinglong-zhang.github.io/zh/openings.html"
+              }
+            ]
           }
-        },
-        "jobLocation": {
-          "@type": "Place",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "逸夫科学大楼",
-            "addressLocality": "沙田, 新界",
-            "addressRegion": "香港",
-            "addressCountry": "中国"
-          }
-        },
-        "employmentType": ["FULL_TIME", "TEMPORARY"],
-        "datePosted": "2025-05-02",
-        "validThrough": "2025-12-01",
-        "applicantLocationRequirements": {
-          "@type": "Country",
-          "name": "China"
-        },
-        "jobStartDate": "2025-09-01",
-        "applicationContact": {
-          "@type": "ContactPoint",
-          "email": "xinglong.zhang[AT]cuhk.edu.hk",
-          "contactType": "Application Inquiries"
-        }
+        ]
       }
     </script>
   </head>

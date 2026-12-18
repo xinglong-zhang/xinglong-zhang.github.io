@@ -34,58 +34,204 @@
       Hong Kong (CUHK)
     </title>
     <script type="application/ld+json">
-      [
-        {
-          "@context": "https://schema.org",
-          "@type": "JobPosting",
-          "title": "Postdoctoral Researcher in Computational Chemistry",
-          "description": "Zhang Lab at CUHK seeks a postdoctoral researcher to contribute to projects at the intersection of computational chemistry and machine learning. Outstanding candidates may be nominated for the RGC Postdoctoral Fellowship Scheme.",
-          "hiringOrganization": {
-            "@type": "Organization",
-            "name": "Zhang Lab at CUHK",
-            "url": "https://xinglong-zhang.github.io/"
-          },
-          "jobLocation": {
-            "@type": "Place",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "Run Run Shaw Science Building",
-              "addressLocality": "Shatin, N.T.",
-              "addressRegion": "Hong Kong",
-              "addressCountry": "China"
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "Zhang Lab",
+            "alternateName": [
+              "Zhang Group",
+              "Xinglong Zhang Lab",
+              "章兴龙课题组"
+            ],
+            "inLanguage": ["en", "zh-Hans"],
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
             }
           },
-          "employmentType": "FULL_TIME",
-          "datePosted": "2024-05-01",
-          "validThrough": "2025-12-31",
-          "url": "https://xinglong-zhang.github.io/openings.html"
-        },
-        {
-          "@context": "https://schema.org",
-          "@type": "JobPosting",
-          "title": "PhD Student in Computational Chemistry",
-          "description": "Zhang Lab at CUHK invites creative and motivated students to apply for the postgraduate programme starting Fall 2025. Funding available through Postgraduate Studentships and the Hong Kong PhD Fellowship Scheme.",
-          "hiringOrganization": {
-            "@type": "Organization",
-            "name": "Zhang Lab at CUHK",
-            "url": "https://xinglong-zhang.github.io/"
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "The Chinese University of Hong Kong",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
           },
-          "jobLocation": {
-            "@type": "Place",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "Run Run Shaw Science Building",
-              "addressLocality": "Shatin, N.T.",
-              "addressRegion": "Hong Kong",
-              "addressCountry": "China"
+          {
+            "@type": "Organization",
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "Department of Chemistry, The Chinese University of Hong Kong",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
             }
           },
-          "employmentType": "FULL_TIME",
-          "datePosted": "2024-05-01",
-          "validThrough": "2025-01-31",
-          "url": "https://xinglong-zhang.github.io/openings.html"
-        }
-      ]
+          {
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "Zhang Lab",
+            "alternateName": [
+              "Zhang Group",
+              "Xinglong Zhang Lab",
+              "章兴龙课题组"
+            ],
+            "description": "Computational chemistry research group at the Department of Chemistry, The Chinese University of Hong Kong, studying organic and organometallic catalysis, developing automation tools and applying machine learning.",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Run Run Shaw Science Building, The Chinese University of Hong Kong",
+              "addressLocality": "Shatin, New Territories",
+              "addressRegion": "Hong Kong",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "Computational chemistry",
+              "Quantum chemistry",
+              "Density functional theory",
+              "Reaction mechanisms",
+              "Organic catalysis",
+              "Organometallic catalysis",
+              "Asymmetric catalysis",
+              "Machine learning interatomic potentials",
+              "Computational chemistry workflow automation"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "Xinglong Zhang",
+            "alternateName": "章兴龙",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Vice-Chancellor Assistant Professor",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "University of Oxford",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "University of Cambridge",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "Computational chemistry",
+              "Quantum chemistry",
+              "Density functional theory",
+              "Reaction mechanisms",
+              "Organic catalysis",
+              "Organometallic catalysis",
+              "Asymmetric catalysis",
+              "Machine learning interatomic potentials",
+              "Computational chemistry workflow automation"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://xinglong-zhang.github.io/openings.html#webpage",
+            "url": "https://xinglong-zhang.github.io/openings.html",
+            "name": "Openings | Zhang Lab | Department of Chemistry | The Chinese University of Hong Kong (CUHK)",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "Join Zhang Lab at CUHK: Openings for postdoctoral researchers, PhD students, and interns in computational chemistry for Fall 2025.",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/openings.html#breadcrumb"
+            },
+            "about": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "mainEntity": {
+              "@id": "https://xinglong-zhang.github.io/openings.html#postdoc"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/openings.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://xinglong-zhang.github.io/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Openings",
+                "item": "https://xinglong-zhang.github.io/openings.html"
+              }
+            ]
+          },
+          {
+            "@type": "JobPosting",
+            "@id": "https://xinglong-zhang.github.io/openings.html#postdoc",
+            "title": "Postdoctoral Researcher in Computational Chemistry",
+            "description": "<p>Zhang Lab at The Chinese University of Hong Kong seeks a highly motivated postdoctoral researcher to work at the intersection of computational chemistry and machine learning. Computational catalysis and programming experience are required. Outstanding candidates will be nominated for the RGC Postdoctoral Fellowship Scheme.<\/p>",
+            "datePosted": "2024-05-01",
+            "employmentType": "FULL_TIME",
+            "hiringOrganization": {
+              "@type": "Organization",
+              "name": "The Chinese University of Hong Kong",
+              "sameAs": "https://www.cuhk.edu.hk/",
+              "logo": "https://xinglong-zhang.github.io/images/logo/cuhk_logo.png"
+            },
+            "jobLocation": {
+              "@type": "Place",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Run Run Shaw Science Building, The Chinese University of Hong Kong",
+                "addressLocality": "Shatin, New Territories",
+                "addressRegion": "Hong Kong",
+                "addressCountry": "HK"
+              }
+            },
+            "directApply": false,
+            "url": "https://xinglong-zhang.github.io/openings.html"
+          }
+        ]
+      }
     </script>
   </head>
 

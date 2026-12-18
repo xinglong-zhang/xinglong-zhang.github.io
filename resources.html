@@ -32,22 +32,624 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Resources | Zhang Lab",
-        "url": "https://xinglong-zhang.github.io/resources.html",
-        "description": "Educational resources for undergraduates and postgraduates in computational chemistry, including quantum chemistry, thermodynamics, statistical mechanics, and mathematical notes, provided by Zhang Lab at The Chinese University of Hong Kong.",
-        "publisher": {
-          "@type": "Organization",
-          "name": "Zhang Lab at CUHK",
-          "url": "https://xinglong-zhang.github.io/",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Run Run Shaw Science Building",
-            "addressLocality": "Shatin, N.T.",
-            "addressRegion": "Hong Kong",
-            "addressCountry": "China"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "Zhang Lab",
+            "alternateName": [
+              "Zhang Group",
+              "Xinglong Zhang Lab",
+              "章兴龙课题组"
+            ],
+            "inLanguage": ["en", "zh-Hans"],
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "The Chinese University of Hong Kong",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "Department of Chemistry, The Chinese University of Hong Kong",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
+            }
+          },
+          {
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "Zhang Lab",
+            "alternateName": [
+              "Zhang Group",
+              "Xinglong Zhang Lab",
+              "章兴龙课题组"
+            ],
+            "description": "Computational chemistry research group at the Department of Chemistry, The Chinese University of Hong Kong, studying organic and organometallic catalysis, developing automation tools and applying machine learning.",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Run Run Shaw Science Building, The Chinese University of Hong Kong",
+              "addressLocality": "Shatin, New Territories",
+              "addressRegion": "Hong Kong",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "Computational chemistry",
+              "Quantum chemistry",
+              "Density functional theory",
+              "Reaction mechanisms",
+              "Organic catalysis",
+              "Organometallic catalysis",
+              "Asymmetric catalysis",
+              "Machine learning interatomic potentials",
+              "Computational chemistry workflow automation"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "Xinglong Zhang",
+            "alternateName": "章兴龙",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Vice-Chancellor Assistant Professor",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "University of Oxford",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "University of Cambridge",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "Computational chemistry",
+              "Quantum chemistry",
+              "Density functional theory",
+              "Reaction mechanisms",
+              "Organic catalysis",
+              "Organometallic catalysis",
+              "Asymmetric catalysis",
+              "Machine learning interatomic potentials",
+              "Computational chemistry workflow automation"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://xinglong-zhang.github.io/resources.html#webpage",
+            "url": "https://xinglong-zhang.github.io/resources.html",
+            "name": "Resources | Zhang Lab @ The Chinese University of Hong Kong",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "Zhang Lab at CUHK: Resources for undergraduates and postgraduates in computational chemistry, including quantum chemistry notes, journal club presentations, and mathematical resources.",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/resources.html#breadcrumb"
+            },
+            "about": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "hasPart": [
+              {
+                "@type": "DigitalDocument",
+                "name": "SISSO: A compressed-sensing method for identifying the best low-dimensional descriptor in an immensity of offered candidates",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club38_jiayi_du_24112026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "High School Students Experimenting with Computational Chemistry: Design-Based Research on and through the “Comp-Chem-Lab”",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club37_myraa_10112026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Reactive machine learning potential for accelerating transition state search in organic synthesis",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club36_tingting_liu_27102026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Density Functional Theory Surrogate Enables Fast and Broad Computational Evaluation of Homogeneous Transition Metal Catalytic Energy Landscapes",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club35_zixuan_gai_30092026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Yield Smarter, Not Harder: Good Practices for Machine Learning of Reaction Outcomes",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club34_lewen_wang_15092026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Nickel-Catalyzed Remote Substitution of Alcohols",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club33_kenyon_chow_01092026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Retrosynformer: Planning MultiStep Chemical Synthesis Routes via a Decision Transformer",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club32_ryan_leung_24082026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Machine Learning of Accurate Energy-Conserving Molecular Force Fields",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club31_jiseung_hong_07082026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "A Deep Learning Approach to Antibiotic Discovery",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club30_andrei_macrineanu_10072026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "A Review of Automated Workflow Pipelines for Computational Chemists",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club29_huiwen_tan_10072026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Rethinking the Nature and Extent of Inductive Effects in Organic Compounds",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club28_thomas_yeung_18062026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Open-Source, Python-Based Redevelopment of the ChemShell Multiscale QM/MM Environment",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club27_jingyi_liu_04062026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Hybrid Computational Strategy for Predicting Complex Ligand–Metal Architectures",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club26_zihan_li_21052026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "gmx_ffconv: A Fast and User-Friendly Semi-Automated All-Atom Force Field Converter for GROMACS",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club25_aixin_han_11052026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Machine Learning for De Novo Molecular Generation: A Comprehensive Review",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club24_lewen_wang_23042026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "AiiDA: automated interactive infrastructure and database for computational science",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club23_huiwen_tan_09042026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "The dark side of the forces: assessing non-conservative force models for atomistic machine learning",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club22_jingyi_liu_26032026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Transferable Enantioselectivity Models from Sparse Data",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club21_zihan_li_03122026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "A practical inverse design approach for high-entropy catalysts using generative AI",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club20_lewen_wang_26022026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Managing the computational chemistry big data problem: the ioChem-BD platform",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club19_huiwen_tan_29012026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Ab initio characterization of protein molecular dynamics with AI2BMD",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club18_jingyi_liu_16012026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Large language model guided automated reaction pathway exploration",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club17_lewen_wang_03112025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potential",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club16_huiwen_tan_13102025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Auto-Qchem: an automated workflow for the generation and storage of DFT calculations for organic molecules",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club15_jingyi_liu_29092025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "UMA: A Family of Universal Models for Atoms",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club14_yu_xie_25082025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Sampling 3D Molecular Conformers with Diffusion Transformers",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club13_summing_cho_11082025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Constructing and explaining machine learning models for chemistry: example of the exploration and design of boron-based Lewis acids",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club12_zihan_li_07252025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Ab initio solution of the many-electron Schrödinger equation with deep neural networks",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club11_huiwen_tan_11072025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Chemception: A Deep Neural Network with Minimal Chemistry Knowledge Matches the Performance of Expert-developed QSAR/QSPR Models",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club10_lewen_wang_04072025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Comparing SMILES and SELFIES tokenization for enhanced chemical language modeling",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club9_summing_cho_27062025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Materials Synthesis Insights from Scientific Literature via Text Extraction and Machine Learning",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club8_isha_kumari_20062025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Leveraging large language models for predictive chemistry",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club7_ansh_arora_30052025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Data extraction from polymer literature using large language models",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club6_zihan_li_23052025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Large language models for scientific discovery in molecular property prediction",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club5_jingyi_liu_16052025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Toward a unified benchmark and framework for deep learning-based prediction of nuclear magnetic resonance chemical shifts",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club4_zihan_li_02052025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Baseline Correction Using a Deep-learning Model Combining ResNet and UNet",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club3_jingyi_liu_25042025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "A review of large language models and autonomous agents in chemistry",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club2_huiwen_tan_18042025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "An automatic end-to-end chemical synthesis development platform powered by large language models",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club1_zihan_li_11042025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Introduction to Quantum Chemistry",
+                "url": "https://xinglong-zhang.github.io/resources/intro_qc.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Use of Thermodynamic Square",
+                "url": "https://xinglong-zhang.github.io/resources/1_thermo_square.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Thermodynamics Quick Summary",
+                "url": "https://xinglong-zhang.github.io/resources/1_thermodynamics_summary.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "A Rather Quick Introduction to Quantum Mechanics",
+                "url": "https://xinglong-zhang.github.io/resources/1_qm.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Statistical Mechanics Part I",
+                "url": "https://xinglong-zhang.github.io/resources/2_statmech.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Hermitian Operators",
+                "url": "https://xinglong-zhang.github.io/resources/hermitian_operators.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Variational Principle",
+                "url": "https://xinglong-zhang.github.io/resources/variational_principle.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Secular Equations",
+                "url": "https://xinglong-zhang.github.io/resources/secular_equations.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Huckel Theory for Special Systems",
+                "url": "https://xinglong-zhang.github.io/resources/huckel.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Molecular vibrations and its resemblance to Huckel problems",
+                "url": "https://xinglong-zhang.github.io/resources/vibrations.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Vectors",
+                "url": "https://xinglong-zhang.github.io/resources/vectors.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Quasi-Rigid-Rotor-Harmonic-Oscillator Approximation",
+                "url": "https://xinglong-zhang.github.io/resources/qausi_RRHO.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/resources.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://xinglong-zhang.github.io/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Resources",
+                "item": "https://xinglong-zhang.github.io/resources.html"
+              }
+            ]
           }
-        }
+        ]
       }
     </script>
   </head>

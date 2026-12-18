@@ -32,81 +32,286 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Zhang Lab at CUHK",
-        "url": "https://xinglong-zhang.github.io/",
-        "member": [
+        "@graph": [
           {
-            "@type": "Person",
-            "name": "Xinglong Zhang",
-            "jobTitle": "Vice-Chancellor Assistant Professor",
-            "email": "xinglong.zhang[AT]cuhk.edu.hk",
-            "url": "https://chem.cuhk.edu.hk/zxl/",
-            "affiliation": {
-              "@type": "Organization",
-              "name": "Department of Chemistry, The Chinese University of Hong Kong"
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "Zhang Lab",
+            "alternateName": [
+              "Zhang Group",
+              "Xinglong Zhang Lab",
+              "章兴龙课题组"
+            ],
+            "inLanguage": ["en", "zh-Hans"],
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
             }
           },
           {
-            "@type": "Person",
-            "name": "Zihan Li",
-            "jobTitle": "PhD Student",
-            "email": "zihanli4011[AT]gmail.com"
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "The Chinese University of Hong Kong",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "Department of Chemistry, The Chinese University of Hong Kong",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
+            }
+          },
+          {
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "Zhang Lab",
+            "alternateName": [
+              "Zhang Group",
+              "Xinglong Zhang Lab",
+              "章兴龙课题组"
+            ],
+            "description": "Computational chemistry research group at the Department of Chemistry, The Chinese University of Hong Kong, studying organic and organometallic catalysis, developing automation tools and applying machine learning.",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Run Run Shaw Science Building, The Chinese University of Hong Kong",
+              "addressLocality": "Shatin, New Territories",
+              "addressRegion": "Hong Kong",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "Computational chemistry",
+              "Quantum chemistry",
+              "Density functional theory",
+              "Reaction mechanisms",
+              "Organic catalysis",
+              "Organometallic catalysis",
+              "Asymmetric catalysis",
+              "Machine learning interatomic potentials",
+              "Computational chemistry workflow automation"
+            ]
           },
           {
             "@type": "Person",
-            "name": "Jingyi Liu",
-            "jobTitle": "PhD Student",
-            "email": "jingyiliu171[AT]gmail.com"
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "Xinglong Zhang",
+            "alternateName": "章兴龙",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Vice-Chancellor Assistant Professor",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "University of Oxford",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "University of Cambridge",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "Computational chemistry",
+              "Quantum chemistry",
+              "Density functional theory",
+              "Reaction mechanisms",
+              "Organic catalysis",
+              "Organometallic catalysis",
+              "Asymmetric catalysis",
+              "Machine learning interatomic potentials",
+              "Computational chemistry workflow automation"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
           },
           {
-            "@type": "Person",
-            "name": "Tingting Liu",
-            "jobTitle": "PhD Student",
-            "email": "youziduyue[AT]126.com",
-            "url": "https://tintt0.github.io/personal-website/"
+            "@type": "AboutPage",
+            "@id": "https://xinglong-zhang.github.io/people.html#webpage",
+            "url": "https://xinglong-zhang.github.io/people.html",
+            "name": "People | Zhang Lab | Department of Chemistry | The Chinese University of Hong Kong (CUHK)",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "Meet the Zhang Lab team at CUHK: Principal Investigator Dr. Xinglong Zhang, graduate students, and collaborators in computational chemistry.",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/people.html#breadcrumb"
+            },
+            "about": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "mainEntity": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
           },
           {
-            "@type": "Person",
-            "name": "Zixuan Gai",
-            "jobTitle": "PhD Student",
-            "email": "Zixuan.Gai[AT]link.cuhk.edu.hk"
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/people.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://xinglong-zhang.github.io/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "People",
+                "item": "https://xinglong-zhang.github.io/people.html"
+              }
+            ]
           },
           {
-            "@type": "Person",
-            "name": "Lewen Wang",
-            "jobTitle": "Visiting Student",
-            "email": "25480413[AT]life.hkbu.edu.hk"
-          },
-          {
-            "@type": "Person",
-            "name": "Ansh Arora",
-            "jobTitle": "Internship Student",
-            "email": "ch1230433[AT]iitd.ac.in"
-          },
-          {
-            "@type": "Person",
-            "name": "Yu Xie",
-            "jobTitle": "Internship Student",
-            "email": "yx418[AT]cam.ac.uk"
-          },
-          {
-            "@type": "Person",
-            "name": "Ayson Han",
-            "jobTitle": "Internship Student",
-            "email": "cc31672[AT]umac.mo"
-          },
-          {
-            "@type": "Person",
-            "name": "Jiseung Hong",
-            "jobTitle": "Internship Student",
-            "email": "jiseung0603[AT]gmail.com"
-          },
-          {
-            "@type": "Person",
-            "name": "Michael Li",
-            "jobTitle": "Internship Student",
-            "email": "1155236041[AT]link.cuhk.edu.hk"
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "member": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+              },
+              {
+                "@type": "Person",
+                "name": "Jiayi Du",
+                "jobTitle": "Postdoctoral Fellow",
+                "image": "https://xinglong-zhang.github.io/images/people/jiayi.jpg",
+                "url": "https://jaydu1996.github.io/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Zihan Li",
+                "jobTitle": "Year 2 PhD Student",
+                "image": "https://xinglong-zhang.github.io/images/people/zihan.jpg",
+                "url": "https://zihanl1.github.io/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Jingyi Liu",
+                "jobTitle": "Year 2 PhD Student",
+                "image": "https://xinglong-zhang.github.io/images/people/jingyi.jpg",
+                "url": "https://liu-jing-yi.github.io/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Zixuan Gai",
+                "jobTitle": "Year 1 PhD Student",
+                "image": "https://xinglong-zhang.github.io/images/people/Zixuan.jpg",
+                "url": "https://laurag172213-bit.github.io/personal-website/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Tingting Liu",
+                "jobTitle": "Year 1 PhD Student",
+                "image": "https://xinglong-zhang.github.io/images/people/ltt.jpg",
+                "url": "https://tintt0.github.io/personal-website/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Lewen Wang",
+                "jobTitle": "Visiting Student from HKBU, advised by Prof Jun (Joelle) Wang",
+                "image": "https://xinglong-zhang.github.io/images/people/leweng.jpg",
+                "url": "https://lewen-wangcc.github.io/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Jiseung Hong",
+                "jobTitle": "Year 4 Undergraduate Student",
+                "image": "https://xinglong-zhang.github.io/images/people/hongjs.png",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Michael Li",
+                "jobTitle": "Year 3 Undergraduate Student",
+                "image": "https://xinglong-zhang.github.io/images/people/Michael.jpg",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Kenyon Chow",
+                "jobTitle": "Year 2 Undergraduate Student",
+                "image": "https://xinglong-zhang.github.io/images/people/Kenyon.jpg",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Myraa Khemlani",
+                "jobTitle": "Year 11 High School Student",
+                "image": "https://xinglong-zhang.github.io/images/people/myraa.jpeg",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Aaryav Khaderia",
+                "jobTitle": "Year 10 High School Student",
+                "image": "https://xinglong-zhang.github.io/images/people/aaryav.jpeg",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              }
+            ]
           }
         ]
       }

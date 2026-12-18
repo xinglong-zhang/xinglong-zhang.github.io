@@ -24,6 +24,13 @@ fmt:              ## Format HTML, CSS, and JS files using Prettier.
 lint:             ## Lint HTML files using htmlhint.
 	$(ENV_PREFIX)npx htmlhint .
 
+# === SEO ===
+
+.PHONY: jsonld
+jsonld:           ## Regenerate the JSON-LD structured data in every page.
+	python3 scripts/update_jsonld.py
+	$(ENV_PREFIX)npx prettier --write --log-level warn "**/*.html"
+
 # === Testing ===
 
 .PHONY: test

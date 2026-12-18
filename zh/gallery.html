@@ -31,122 +31,544 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ImageGallery",
-        "name": "章兴龙课题组活动画廊",
-        "url": "https://xinglong-zhang.github.io/zh/gallery.html",
-        "description": "章兴龙课题组的活动画廊，展示2024年在新加坡SICC-12、ICPOC-26北京会议及厦门大学、香港浸会大学等地的学术报告照片。",
-        "publisher": {
-          "@type": "Organization",
-          "name": "章兴龙课题组 @ 香港中文大学",
-          "url": "https://xinglong-zhang.github.io/",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "逸夫科学大楼",
-            "addressLocality": "沙田, 新界",
-            "addressRegion": "香港",
-            "addressCountry": "中国"
-          }
-        },
-        "image": [
+        "@graph": [
           {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/social/5.jpg",
-            "caption": "新学期: 课题组聚餐及圣诞礼物交换，香港中文大学，2026年1月"
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "inLanguage": ["en", "zh-Hans"],
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
           },
           {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/social/6.jpg",
-            "caption": "新学期: 课题组聚餐及圣诞礼物交换，香港中文大学，2026年1月"
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "香港中文大学",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
           },
           {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/sicc121.jpeg",
-            "description": "SICC-12会议报告照片1，新加坡，2024年12月12日"
+            "@type": "Organization",
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "香港中文大学化学系",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
+            }
           },
           {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/sicc122.jpeg",
-            "description": "SICC-12会议报告照片2，新加坡，2024年12月12日"
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "description": "香港中文大学化学系章兴龙课题组，专注于计算化学与量子化学，研究有机及有机金属催化，开发自动化工具并应用机器学习技术。",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "香港中文大学逸夫科学大楼",
+              "addressLocality": "新界沙田",
+              "addressRegion": "香港",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ]
           },
           {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/sicc123.jpg",
-            "description": "SICC-12计算化学会议报告照片3，新加坡，2024年12月12日"
+            "@type": "Person",
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "章兴龙",
+            "alternateName": "Xinglong Zhang",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "校长助理教授",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/zh/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "牛津大学",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "剑桥大学",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
           },
           {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/sicc124.jpg",
-            "description": "SICC-12会议报告照片4，新加坡，2024年12月12日"
+            "@type": "ImageGallery",
+            "@id": "https://xinglong-zhang.github.io/zh/gallery.html#webpage",
+            "url": "https://xinglong-zhang.github.io/zh/gallery.html",
+            "name": "活动画廊 | 章兴龙课题组 @ 香港中文大学",
+            "inLanguage": "zh-Hans",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "章兴龙课题组活动画廊，香港中文大学：浏览2024年学术会议和报告的照片，包括SICC-12、ICPOC-26及多所大学的学术交流。",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/zh/gallery.html#breadcrumb"
+            },
+            "about": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "image": [
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/pubs/covers/nature_catalysis_2025_8_11_cover_art.png",
+                "caption": "Nature Catalysis"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/pubs/covers/jacs_2025_147_34_cover_art.jpg",
+                "caption": "JACS"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/pubs/covers/accacs.2026.16.issue19.jpg",
+                "caption": "ACS Catalysis"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/resources/chemsmart_poster.png",
+                "caption": "CHEMSMART 学术墙报海报"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ai_in_chemistry_xiamen1.jpg",
+                "caption": "Xiamen Conference, Nov 2026"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ai_in_chemistry_xiamen2.jpg",
+                "caption": "Xiamen Conference, Nov 2026"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ningbo1.jpeg",
+                "caption": "宁波学术会议，2026年10月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ningbo2.jpeg",
+                "caption": "宁波学术会议，2026年10月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/202609_social1.jpeg",
+                "caption": "中秋节庆祝活动，2026年9月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/202609_social2.jpeg",
+                "caption": "教师节庆祝活动，2026年9月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/202609_social3.jpeg",
+                "caption": "教师节庆祝活动，2026年9月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/202609_social4.jpeg",
+                "caption": "羽毛球活动，2026年9月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ho_visit4.jpg",
+                "caption": "新南威尔士大学何俊明教授来访香港中文大学，2026年9月14日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ho_visit1.jpg",
+                "caption": "何俊明教授学术报告，香港中文大学，2026年9月14日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ho_visit3.jpg",
+                "caption": "何俊明教授学术报告现场，香港中文大学，2026年9月14日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ho_visit2.jpg",
+                "caption": "何俊明教授与章博士合影，2026年9月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/sioc_visit1.jpg",
+                "caption": "SIOC academic talk by Dr Zhang, Aug 2026"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/sioc_visit2.jpg",
+                "caption": "SIOC academic talk by Dr Zhang, Aug 2026"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/xue_visit1.jpg",
+                "caption": "中国科学院上海有机化学研究所薛小松教授来访香港中文大学，2026年8月13日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/xue_visit2.jpg",
+                "caption": "中国科学院上海有机化学研究所薛小松教授学术报告，香港中文大学，2026年8月13日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/song_visit.jpg",
+                "caption": "福州大学宋秋玲教授来访香港中文大学，2026年8月12日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/liao_qi_visit.jpg",
+                "caption": "华中科技大学廖荣臻教授与武汉大学戚孝天教授来访香港中文大学，2026年8月11日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/11.jpg",
+                "caption": "中国科学技术大学张清伟教授来访香港中文大学，2026年7月16日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/12.jpg",
+                "caption": "中国科学技术大学张清伟教授来访香港中文大学，2026年7月16日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/9.jpg",
+                "caption": "婧怡在研究生研讨日上呈现的学术海报"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/10.jpg",
+                "caption": "婧怡在科学论坛上呈现的学术海报"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/5.jpg",
+                "caption": "新学期: 课题组聚餐及圣诞礼物交换，2026年1月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/6.jpg",
+                "caption": "新学期: 课题组聚餐及圣诞礼物交换，2026年1月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/7.jpg",
+                "caption": "新学期: 课题组聚餐及圣诞礼物交换，2026年1月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/8.jpg",
+                "caption": "新学期: 课题组聚餐及圣诞礼物交换，2026年1月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/wuhan1.jpg",
+                "caption": "Wuhan academic talk by Dr Zhang, Dec 2024"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/wuhan2.jpg",
+                "caption": "Wuhan academic talk by Dr Zhang, Dec 2024"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/wuhan3.jpg",
+                "caption": "Wuhan academic talk by Dr Zhang, Dec 2024"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/wuhan4.jpg",
+                "caption": "Wuhan academic talk by Dr Zhang, Dec 2024"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/wuhan5.jpg",
+                "caption": "Wuhan academic talk by Dr Zhang, Dec 2024"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/wuhan6.jpg",
+                "caption": "Wuhan academic talk by Dr Zhang, Dec 2024"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/fzu1.jpg",
+                "caption": "FZU academic talk by Dr Zhang, Dec 2025"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/fzu2.jpg",
+                "caption": "Dr Zhang computational chemistry talk at FZU, Dec 2025"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ruyi_visit1.jpg",
+                "caption": "Ruyi Visits 1"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ruyi_visit2.jpg",
+                "caption": "Ruyi Visits 2"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ruyi_visit3.jpg",
+                "caption": "Ruyi Visits 3"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/ruyi_visit4.jpg",
+                "caption": "Ruyi Visits 4"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/jamal_visit1.jpg",
+                "caption": "Jamal Visits 1"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/jamal_visit2.jpg",
+                "caption": "Jamal Visits 2"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/jamal_visit3.jpg",
+                "caption": "Jamal Visits 3"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/jamal_visit4.jpg",
+                "caption": "Jamal Visits 4"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/iccoc1.jpg",
+                "caption": "ICCOC25"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/iccoc2.jpg",
+                "caption": "ICCOC25"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/iccoc3.jpg",
+                "caption": "ICCOC25"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/iccoc4.jpg",
+                "caption": "ICCOC25"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/feliu_visit1.jpg",
+                "caption": "Feliu Visits 1"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/feliu_visit2.jpg",
+                "caption": "Feliu Visits 2"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/feliu_visit3.jpg",
+                "caption": "Feliu Visits 3"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/feliu_visit4.jpg",
+                "caption": "Feliu Visits 4"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/1.jpeg",
+                "caption": "小组聚餐，2025年9月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/2.jpeg",
+                "caption": "小组羽毛球活动，2025年9月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/3.jpeg",
+                "caption": "教师节，2025年9月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/social/4.jpeg",
+                "caption": "小组聚餐，2025年9月"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/sicc121.jpeg",
+                "caption": "SICC-12会议报告照片1，新加坡，2024年12月12日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/sicc122.jpeg",
+                "caption": "SICC-12会议报告照片2，新加坡，2024年12月12日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/sicc124.jpg",
+                "caption": "SICC-12会议报告照片4，新加坡，2024年12月12日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/sicc123.jpg",
+                "caption": "SICC-12计算化学会议报告照片3，新加坡，2024年12月12日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/xmu1.jpeg",
+                "caption": "厦门大学学术报告照片1，2024年10月28日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/xmu2.jpeg",
+                "caption": "厦门大学计算化学学术报告照片2，2024年10月28日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/hkbu1.JPG",
+                "caption": "香港浸会大学学术报告照片1，2024年10月22日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/hkbu2.jpg",
+                "caption": "香港浸会大学学术报告照片2，2024年10月22日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/hkust1.jpg",
+                "caption": "香港科技大学学术报告照片1，2024年10月9日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/hkust2.jpg",
+                "caption": "香港科技大学计算化学学术报告照片2，2024年10月9日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/icpoc3.jpg",
+                "caption": "ICPOC-26计算化学会议报告照片3，北京，2024年6月20日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/icpoc2.jpg",
+                "caption": "ICPOC-26会议报告照片2，北京，2024年6月20日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/icpoc1.jpg",
+                "caption": "ICPOC-26会议报告照片1，北京，2024年6月20日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/icpoc4.jpg",
+                "caption": "ICPOC-26会议报告照片4，北京，2024年6月20日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/nus_talk.jpeg",
+                "caption": "新加坡国立大学学术报告照片1，2024年6月24日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/nus_group.jpg",
+                "caption": "新加坡国立大学课题组合影照片2，2024年6月24日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/suzhou_talk.jpg",
+                "caption": "苏州大学学术报告照片1，2024年6月11日"
+              },
+              {
+                "@type": "ImageObject",
+                "contentUrl": "https://xinglong-zhang.github.io/images/visits/suzhou_group.jpg",
+                "caption": "苏州大学课题组合影照片2，2024年6月11日"
+              }
+            ]
           },
           {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/xmu1.jpeg",
-            "description": "厦门大学学术报告照片1，2024年10月28日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/xmu2.jpeg",
-            "description": "厦门大学计算化学学术报告照片2，2024年10月28日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/hkbu1.JPG",
-            "description": "香港浸会大学学术报告照片1，2024年10月22日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/hkbu2.jpg",
-            "description": "香港浸会大学学术报告照片2，2024年10月22日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/hkust1.jpg",
-            "description": "香港科技大学学术报告照片1，2024年10月9日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/hkust2.jpg",
-            "description": "香港科技大学计算化学学术报告照片2，2024年10月9日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/icpoc1.jpg",
-            "description": "ICPOC-26会议报告照片1，北京，2024年6月20日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/icpoc2.jpg",
-            "description": "ICPOC-26会议报告照片2，北京，2024年6月20日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/icpoc3.jpg",
-            "description": "ICPOC-26计算化学会议报告照片3，北京，2024年6月20日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/icpoc4.jpg",
-            "description": "ICPOC-26会议报告照片4，北京，2024年6月20日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/nus_talk.jpeg",
-            "description": "新加坡国立大学学术报告照片1，2024年6月24日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/nus_group.jpg",
-            "description": "新加坡国立大学课题组合影照片2，2024年6月24日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/suzhou_talk.jpg",
-            "description": "苏州大学学术报告照片1，2024年6月11日"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://xinglong-zhang.github.io/images/visits/suzhou_group.jpg",
-            "description": "苏州大学课题组合影照片2，2024年6月11日"
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/zh/gallery.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://xinglong-zhang.github.io/zh/index.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "活动画廊",
+                "item": "https://xinglong-zhang.github.io/zh/gallery.html"
+              }
+            ]
           }
         ]
       }

@@ -37,41 +37,3256 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "name": "Publications | Zhang Lab",
-        "description": "A collection of peer-reviewed publications, book chapters, and theses from Zhang Lab at The Chinese University of Hong Kong, focusing on computational chemistry and organocatalysis.",
-        "url": "https://xinglong-zhang.github.io/publications.html",
-        "publisher": {
-          "@type": "Organization",
-          "name": "The Chinese University of Hong Kong",
-          "url": "https://www.cuhk.edu.hk"
-        },
-        "mainEntity": [
+        "@graph": [
           {
-            "@type": "ScholarlyArticle",
-            "headline": "Photochemical Dual Radical Coupling of Carboxylates with Alkenes/Heteroarenes via Diradical Equivalents",
-            "author": [
-              { "@type": "Person", "name": "Xinglong Zhang" },
-              { "@type": "Person", "name": "Yonggui Robin Chi" }
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "Zhang Lab",
+            "alternateName": [
+              "Zhang Group",
+              "Xinglong Zhang Lab",
+              "章兴龙课题组"
             ],
-            "datePublished": "2025",
+            "inLanguage": ["en", "zh-Hans"],
             "publisher": {
-              "@type": "Organization",
-              "name": "Journal of the American Chemical Society"
+              "@id": "https://xinglong-zhang.github.io/#lab"
             }
           },
           {
-            "@type": "ScholarlyArticle",
-            "headline": "Asymmetric Synthesis of S(IV)-Stereogenic Sulfinimidate Esters by Sulfinamide Activation",
-            "author": [
-              { "@type": "Person", "name": "Xinglong Zhang" },
-              { "@type": "Person", "name": "Xingxing Wu" }
-            ],
-            "datePublished": "2025",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Angewandte Chemie International Edition"
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "The Chinese University of Hong Kong",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "Department of Chemistry, The Chinese University of Hong Kong",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
             }
+          },
+          {
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "Zhang Lab",
+            "alternateName": [
+              "Zhang Group",
+              "Xinglong Zhang Lab",
+              "章兴龙课题组"
+            ],
+            "description": "Computational chemistry research group at the Department of Chemistry, The Chinese University of Hong Kong, studying organic and organometallic catalysis, developing automation tools and applying machine learning.",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Run Run Shaw Science Building, The Chinese University of Hong Kong",
+              "addressLocality": "Shatin, New Territories",
+              "addressRegion": "Hong Kong",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "Computational chemistry",
+              "Quantum chemistry",
+              "Density functional theory",
+              "Reaction mechanisms",
+              "Organic catalysis",
+              "Organometallic catalysis",
+              "Asymmetric catalysis",
+              "Machine learning interatomic potentials",
+              "Computational chemistry workflow automation"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "Xinglong Zhang",
+            "alternateName": "章兴龙",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "Vice-Chancellor Assistant Professor",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "University of Oxford",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "University of Cambridge",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "Computational chemistry",
+              "Quantum chemistry",
+              "Density functional theory",
+              "Reaction mechanisms",
+              "Organic catalysis",
+              "Organometallic catalysis",
+              "Asymmetric catalysis",
+              "Machine learning interatomic potentials",
+              "Computational chemistry workflow automation"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://xinglong-zhang.github.io/publications.html#webpage",
+            "url": "https://xinglong-zhang.github.io/publications.html",
+            "name": "Publications | Zhang Lab | Department of Chemistry | CUHK",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "Explore the latest publications from Zhang Lab at CUHK, focusing on computational chemistry, organocatalysis, and materials science. Access peer-reviewed papers, book chapters, and theses.",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/publications.html#breadcrumb"
+            },
+            "about": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "mainEntity": {
+              "@type": "ItemList",
+              "numberOfItems": 64,
+              "itemListOrder": "https://schema.org/ItemListOrderDescending",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "CHEMSMART: Chemistry Simulation and Modeling Automation Toolkit for High-Efficiency Computational Chemistry Workflows",
+                    "name": "CHEMSMART: Chemistry Simulation and Modeling Automation Toolkit for High-Efficiency Computational Chemistry Workflows",
+                    "url": "https://arxiv.org/abs/2508.20042",
+                    "author": [
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tan, H."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, B. W. J."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "publisher": {
+                      "@type": "Organization",
+                      "name": "arXiv"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Biocatalytic [3 + 2] Cycloadditions via Asymmetric DNA Catalysis",
+                    "name": "Biocatalytic [3 + 2] Cycloadditions via Asymmetric DNA Catalysis",
+                    "url": "https://doi.org/10.1021/jacs.6c21223",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.6c21223"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Ye, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Gu, Z.-Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Shi, Q."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhu, R.-Y."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides",
+                    "name": "Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides",
+                    "url": "https://doi.org/10.1126/science.aeh7574",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1126/science.aeh7574"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Lu, P."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ouyang, Y."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Yu, J.-Q."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Science"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "A Bowl-Shaped B,N-Tetraquinane Organic Super-Reductant",
+                    "name": "A Bowl-Shaped B,N-Tetraquinane Organic Super-Reductant",
+                    "url": "https://doi.org/10.1021/jacs.6c18155",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.6c18155"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Xu, G."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, Z."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Lu, Z."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 5,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Interfragment interactions in outer-sphere radical addition control Z-selectivity in iron-catalyzed allene dialkylation",
+                    "name": "Interfragment interactions in outer-sphere radical addition control Z-selectivity in iron-catalyzed allene dialkylation",
+                    "url": "https://doi.org/10.3762/bjoc.22.142",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.3762/bjoc.22.142"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Li, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Yeung, Y.-H."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Beilstein J. Org. Chem."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 6,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Unlocking Diverse Asymmetric Three-Component Reactions via Crowding Effects Within DNA Scaffolds",
+                    "name": "Unlocking Diverse Asymmetric Three-Component Reactions via Crowding Effects Within DNA Scaffolds",
+                    "url": "https://doi.org/10.1002/anie.1654259",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.1654259"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Zheng, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Dai, R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Gu, Z.-Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, L.-W."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhu, R.-Y."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 7,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Ligand-Controlled Chemodivergent Telomerization and Hydrofunctionalization of Isoprene with Hydrazones under Ni Catalysis",
+                    "name": "Ligand-Controlled Chemodivergent Telomerization and Hydrofunctionalization of Isoprene with Hydrazones under Ni Catalysis",
+                    "url": "https://doi.org/10.1002/anie.4023427",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.4023427"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, L.-M."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ding, Z.-Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Song, T.-T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Julaiti, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ji, D.-W."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ye, Z.-S."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, Q.-A."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 8,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "CO2 Hydrogenation to Methanol Catalyzed by Mn-SNS Complex: Role of fac/mer Isomerism on Catalytic Reactivities",
+                    "name": "CO2 Hydrogenation to Methanol Catalyzed by Mn-SNS Complex: Role of fac/mer Isomerism on Catalytic Reactivities",
+                    "url": "https://doi.org/10.1021/acscatal.6c03391",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acscatal.6c03391"
+                    },
+                    "sameAs": "https://pubs.acs.org/doi/10.1021/acscatal.6c03391",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Vummaleti, S. V. C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tan, H."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, J."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "ACS Catal."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 9,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Substrate-Controlled Enantiodivergence in Ni-Catalyzed Access to Phosphorylated Oxindoles with Quaternary Stereocenters",
+                    "name": "Substrate-Controlled Enantiodivergence in Ni-Catalyzed Access to Phosphorylated Oxindoles with Quaternary Stereocenters",
+                    "url": "https://doi.org/10.1002/anie.4623924",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.4623924"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Zhu, H."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Luo, S."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, J. (J.)."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 10,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Locking of CO2 in a Bio-inspired Porous-Organic-Polymeric Prison: Impact of Aliphatic Odd-Even Linker Combination",
+                    "name": "Locking of CO2 in a Bio-inspired Porous-Organic-Polymeric Prison: Impact of Aliphatic Odd-Even Linker Combination",
+                    "url": "https://doi.org/10.1021/acsmaterialslett.6c00007",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acsmaterialslett.6c00007"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Das, N."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Biswas, C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Vummaleti, S. V. C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Azizivahed, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Huang, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, W."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Mondal J."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "ACS Materials Lett."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 11,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Additive-Controlled Regioswitching in Ni-Catalyzed Enantioselective Hydrophosphination of Unactivated Alkenes",
+                    "name": "Additive-Controlled Regioswitching in Ni-Catalyzed Enantioselective Hydrophosphination of Unactivated Alkenes",
+                    "url": "https://doi.org/10.1021/jacs.5c19022",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.5c19022"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Zhou, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tao, S."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, J. (J.)."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 12,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Growth of Ionic Polymers on ZIFs to Construct Core-shell Hybrid Materials via Coordination Interactions for Catalytic CO2 Conversion",
+                    "name": "Growth of Ionic Polymers on ZIFs to Construct Core-shell Hybrid Materials via Coordination Interactions for Catalytic CO2 Conversion",
+                    "url": "https://doi.org/10.1016/j.jcou.2026.103325",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1016/j.jcou.2026.103325"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Wang, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Teong, S. P."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chan, S. P."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, Z."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, Y."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. CO2 Util."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 13,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Stereocontrol on Helical Bimetallic DNA Catalysts with Switchable Enantioselectivity via Dynamic Reaction Distance Regulation",
+                    "name": "Stereocontrol on Helical Bimetallic DNA Catalysts with Switchable Enantioselectivity via Dynamic Reaction Distance Regulation",
+                    "url": "https://doi.org/10.1021/jacs.5c17408",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.5c17408"
+                    },
+                    "sameAs": "https://pubs.acs.org/doi/10.1021/jacs.5c17408",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Sheng, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Koh, K. K. Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Shi, Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zheng, Y."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhu, R."
+                      }
+                    ],
+                    "datePublished": "2026",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 14,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Organocatalytic Iminium-Assisted Asymmetric B(sp²)-to-B(sp³) Transformation",
+                    "name": "Organocatalytic Iminium-Assisted Asymmetric B(sp²)-to-B(sp³) Transformation",
+                    "url": "https://doi.org/10.1038/s41467-025-65393-9",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s41467-025-65393-9"
+                    },
+                    "sameAs": "https://www.nature.com/articles/s41467-025-65393-9",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Nong, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Vummaleti, S. V. C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Sun, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Jin, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Huang, H."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Hao, E."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nat. Commun."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 15,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Theoretical studies on anhydride dynamic covalent bond exchange mechanisms",
+                    "name": "Theoretical studies on anhydride dynamic covalent bond exchange mechanisms",
+                    "url": "https://doi.org/10.1038/s42004-025-01736-3",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s42004-025-01736-3"
+                    },
+                    "sameAs": "https://www.nature.com/articles/s42004-025-01736-3",
+                    "author": [
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, N."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Sullivan, M. B."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zheng, J."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Commun. Chem."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 16,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "DNA phosphates are effective catalysts for asymmetric ion-pairing catalysis in water",
+                    "name": "DNA phosphates are effective catalysts for asymmetric ion-pairing catalysis in water",
+                    "url": "https://doi.org/10.1038/s41929-025-01437-z",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s41929-025-01437-z"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Li, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zheng, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhao, Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Yap, A."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhu, R."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nat. Catal."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 17,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Photocatalytic oxygen-atom transmutation of oxetanes",
+                    "name": "Photocatalytic oxygen-atom transmutation of oxetanes",
+                    "url": "https://doi.org/10.1038/s41586-025-09723-3",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s41586-025-09723-3"
+                    },
+                    "sameAs": "https://www.nature.com/articles/s41586-025-09723-3",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, Y.-Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, S.-H."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Koh, M. J."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nature"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 18,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Organocatalyzed atroposelective dynamic kinetic resolutions via transient seven-membered cyclic hemiacetals",
+                    "name": "Organocatalyzed atroposelective dynamic kinetic resolutions via transient seven-membered cyclic hemiacetals",
+                    "url": "https://doi.org/10.1126/sciadv.adx8255",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1126/sciadv.adx8255"
+                    },
+                    "sameAs": "https://www.science.org/doi/10.1126/sciadv.adx8255",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Zhou, Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Yuan, W."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Vummaleti, S. V. C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Xiang, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhu, B."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Yang, X."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Sci. Adv."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 19,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "MS25: Materials Science Focused Benchmark Dataset for Machine Learning Interatomic Potentials",
+                    "name": "MS25: Materials Science Focused Benchmark Dataset for Machine Learning Interatomic Potentials",
+                    "url": "https://doi.org/10.1021/acs.jcim.5c01262",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acs.jcim.5c01262"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Maxson, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Soyemi, A."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, B. W. J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Szilvási, T."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Chem. Inf. Model."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 20,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Regiodivergent Hydrophosphination of Bicyclo[1.1.0]-Butanes under Catalyst Control",
+                    "name": "Regiodivergent Hydrophosphination of Bicyclo[1.1.0]-Butanes under Catalyst Control",
+                    "url": "https://doi.org/10.1038/s41467-025-61415-8",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s41467-025-61415-8"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Huang, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tan, H."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Cui, R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Hu, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Jia J."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, Q.-W."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nat. Commun."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 21,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Carbene-Catalyzed Intramolecular Cyclization to Access Inherently Chiral Saddle-Shaped Lactones: Achiral Bases Alternate Product Chirality",
+                    "name": "Carbene-Catalyzed Intramolecular Cyclization to Access Inherently Chiral Saddle-Shaped Lactones: Achiral Bases Alternate Product Chirality",
+                    "url": "https://doi.org/10.1021/jacs.5c05380",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.5c05380"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Wei, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhou, Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wei, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tu, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ren, S.-C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Yang, X."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 22,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Divergent Construction of Cyclobutane-Fused Pentacyclic Scaffolds via Double Dearomative Photocycloaddition",
+                    "name": "Divergent Construction of Cyclobutane-Fused Pentacyclic Scaffolds via Double Dearomative Photocycloaddition",
+                    "url": "https://doi.org/10.1002/anie.202505906",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.202505906"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Song, T.-T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Lin, F."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Xu, S.-T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhou, B.-C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, L.-M."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Guo, S.-Y."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, Q.-A."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 23,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Photochemical Dual Radical Coupling of Carboxylates with Alkenes/Heteroarenes via Diradical Equivalents",
+                    "name": "Photochemical Dual Radical Coupling of Carboxylates with Alkenes/Heteroarenes via Diradical Equivalents",
+                    "url": "https://doi.org/10.1021/jacs.5c00835",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.5c00835"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Wang, G."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ding, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wu, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Jin, J."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Huang, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ren, S-C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 24,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Asymmetric Synthesis of S(IV)-Stereogenic Sulfinimidate Esters by Sulfinamide Activation",
+                    "name": "Asymmetric Synthesis of S(IV)-Stereogenic Sulfinimidate Esters by Sulfinamide Activation",
+                    "url": "https://doi.org/10.1002/anie.202500170",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.202500170"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Xiong, Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liao, M."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhao, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wu, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Hong, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wu, X."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 25,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Unravelling the Mechanism and Influence of Auxiliary Ligands on the Isomerization of Neutral [P,O]-Chelated Nickel Complexes for Olefin Polymerization",
+                    "name": "Unravelling the Mechanism and Influence of Auxiliary Ligands on the Isomerization of Neutral [P,O]-Chelated Nickel Complexes for Olefin Polymerization",
+                    "url": "https://doi.org/10.1021/acs.joc.4c02856",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acs.joc.4c02856"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Tan, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, J."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Org. Chem."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 26,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "NHC-Mediated Photocatalytic Para-Selective C-H Acylation of Aryl Alcohols: Regioselectivity Control via Remote Radical Spiro Cyclization",
+                    "name": "NHC-Mediated Photocatalytic Para-Selective C-H Acylation of Aryl Alcohols: Regioselectivity Control via Remote Radical Spiro Cyclization",
+                    "url": "https://doi.org/10.1007/s11426-024-2481-5",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1007/s11426-024-2481-5"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Peng, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liao, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, D."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tu, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, D."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Cheng, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Huang, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ren, S-C."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Sci. China Chem."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 27,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Carbene catalysed chirality-controlled site-selective acylation of saccharides",
+                    "name": "Carbene catalysed chirality-controlled site-selective acylation of saccharides",
+                    "url": "https://doi.org/10.1038/s41467-024-55282-y",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s41467-024-55282-y"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Liu, Y.-G."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhong, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tang, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, H."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Vummaleti, S. V. C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Peng, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Peng, P."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nat. Commun."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 28,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Influence of Keto-Enol Tautomerism in Regulating CO2 Photoreduction Activity in Porous Organic Porphyrinic Photopolymer",
+                    "name": "Influence of Keto-Enol Tautomerism in Regulating CO2 Photoreduction Activity in Porous Organic Porphyrinic Photopolymer",
+                    "url": "https://doi.org/10.1021/acsami.4c17714",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acsami.4c17714"
+                    },
+                    "sameAs": "https://pubs.acs.org/doi/10.1021/acsami.4c17714",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Boruah A."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Boro B."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Paul R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ghosh, R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Mohapatra, D."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li P.-Z."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Mondal J."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "ACS Appl. Mater. Interfaces"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 29,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Kinetically-controlled Z-alkene Synthesis using Iron-catalysed Allene Dialkylation",
+                    "name": "Kinetically-controlled Z-alkene Synthesis using Iron-catalysed Allene Dialkylation",
+                    "url": "https://doi.org/10.1038/s44160-024-00658-7",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s44160-024-00658-7"
+                    },
+                    "sameAs": "https://www.nature.com/articles/s44160-024-00658-7",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Tan, T-D."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tee, K. Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Luo, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Qian, P-C."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Koh, M. J."
+                      }
+                    ],
+                    "datePublished": "2025",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nat. Synth."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 30,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Synthesis of β-(Hetero)aryl Ketones via Ligand-Enabled Nondirected C-H Alkylation",
+                    "name": "Synthesis of β-(Hetero)aryl Ketones via Ligand-Enabled Nondirected C-H Alkylation",
+                    "url": "https://doi.org/10.1021/acscatal.4c04319",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acscatal.4c04319"
+                    },
+                    "sameAs": "https://pubs.acs.org/doi/10.1021/acscatal.4c04319",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Bairagi, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Porey, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Vummaleti, S. V. C."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Lahiri, G. K."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, D."
+                      }
+                    ],
+                    "datePublished": "2024",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "ACS Catal."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 31,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Catalyst Control over S(IV)-stereogenicity via Carbene-derived Sulfinyl Azolium Intermediates",
+                    "name": "Catalyst Control over S(IV)-stereogenicity via Carbene-derived Sulfinyl Azolium Intermediates",
+                    "url": "https://doi.org/10.1021/jacs.4c10486",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.4c10486"
+                    },
+                    "sameAs": "https://pubs.acs.org/doi/10.1021/jacs.4c10486",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Li, B."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Hu, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liao, M."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Xiong, Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wu, X."
+                      }
+                    ],
+                    "datePublished": "2024",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 32,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Photocatalytic Direct para-selective C-H Amination of Benzyl Alcohols: Selectivity Independent of Side Substituents",
+                    "name": "Photocatalytic Direct para-selective C-H Amination of Benzyl Alcohols: Selectivity Independent of Side Substituents",
+                    "url": "https://doi.org/10.1002/anie.202407293",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.202407293"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Liu, D."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tu, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Nie, G."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liao, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ren, S-C."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2024",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 33,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Advancing Recyclable Thermosets through C=C/C=N Dynamic Covalent Metathesis Chemistry",
+                    "name": "Advancing Recyclable Thermosets through C=C/C=N Dynamic Covalent Metathesis Chemistry",
+                    "url": "https://doi.org/10.1021/jacs.4c05346",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.4c05346"
+                    },
+                    "sameAs": "https://pubs.acs.org/doi/10.1021/jacs.4c05346",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Zheng, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Feng, H."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zheng, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ng, J. K. W."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Hadjichristidis, N."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, Z."
+                      }
+                    ],
+                    "datePublished": "2024",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 34,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Ionic Hydrogen Bond-Assisted Catalytic Construction of Nitrogen Stereogenic Center via Formal Desymmetrization of Remote Diols",
+                    "name": "Ionic Hydrogen Bond-Assisted Catalytic Construction of Nitrogen Stereogenic Center via Formal Desymmetrization of Remote Diols",
+                    "url": "https://doi.org/10.1002/anie.202404979",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.202404979"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Luo, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liao, M."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, W."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhao, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tang, K."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zheng, P."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wu, X."
+                      }
+                    ],
+                    "datePublished": "2024",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 35,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Congested C(sp3)-rich Architectures by Iron-catalyzed Conjunctive Alkylation",
+                    "name": "Congested C(sp3)-rich Architectures by Iron-catalyzed Conjunctive Alkylation",
+                    "url": "https://doi.org/10.1038/s41929-024-01113-8",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s41929-024-01113-8"
+                    },
+                    "sameAs": "https://www.nature.com/articles/s41929-024-01113-8",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Tan. T.-D."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Serviano, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Luo, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Qian, P.-C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Holland P."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Koh, M. J."
+                      }
+                    ],
+                    "datePublished": "2024",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nat. Catal."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 36,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Non-crystalline Zeolitic Imidazolate Frameworks Tethered with Ionic Liquids as Catalysts for CO2 Conversion into Cyclic Carbonates",
+                    "name": "Non-crystalline Zeolitic Imidazolate Frameworks Tethered with Ionic Liquids as Catalysts for CO2 Conversion into Cyclic Carbonates",
+                    "url": "https://doi.org/10.1021/acsami.3c19500",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acsami.3c19500"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Wang, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Yi, G."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Teong S. P."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chan S. P."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, Y."
+                      }
+                    ],
+                    "datePublished": "2024",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "ACS Appl. Mater. Interfaces"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 37,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Nondirected C–H/C–F Coupling for the Synthesis of α-Fluoro Olefinated Arenes",
+                    "name": "Nondirected C–H/C–F Coupling for the Synthesis of α-Fluoro Olefinated Arenes",
+                    "url": "https://doi.org/10.1021/acscatal.3c02975",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acscatal.3c02975"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Porey, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Bairagi, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Guin, S."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, D."
+                      }
+                    ],
+                    "datePublished": "2023",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "ACS Catal."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 38,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Directing Group Assisted para-Selective C-H Alkynylation of Unbiased Arenes Enabled by Rhodium Catalysis",
+                    "name": "Directing Group Assisted para-Selective C-H Alkynylation of Unbiased Arenes Enabled by Rhodium Catalysis",
+                    "url": "https://pubs.rsc.org/en/content/articlelanding/2023/sc/d3sc03528j",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Dutta, U."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Prakash, G."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Devi, K."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Borah, K."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, D."
+                      }
+                    ],
+                    "datePublished": "2023",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Chem. Sci."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 39,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Access to Unsaturated Bicyclic Lactones by Overriding Conventional C(sp3)−H Site Selectivity",
+                    "name": "Access to Unsaturated Bicyclic Lactones by Overriding Conventional C(sp3)−H Site Selectivity",
+                    "url": "https://doi.org/10.1038/s41557-023-01295-x",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s41557-023-01295-x"
+                    },
+                    "sameAs": "https://www.nature.com/articles/s41557-023-01295-x",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Das, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ali, W."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ghosh, A."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Pal, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Mandal1, A."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chitrala, T."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Dutta, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Pothikumar, R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ge, H."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, D."
+                      }
+                    ],
+                    "datePublished": "2023",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nat. Chem."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 40,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Accelerating Explicit Solvent Models of Heterogeneous Catalysts with Machine Learning Interatomic Potentials",
+                    "name": "Accelerating Explicit Solvent Models of Heterogeneous Catalysts with Machine Learning Interatomic Potentials",
+                    "url": "https://doi.org/10.1039/D3SC02482B",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1039/D3SC02482B"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Chen, B. W. J."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, J."
+                      }
+                    ],
+                    "datePublished": "2023",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Chem. Sci."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 41,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Chiral Phosphoric Acid Catalyzed Asymmetric Hydrolysis of Biaryl Oxazepines for the Synthesis of Axially Chiral Biaryl Amino Phenol Derivatives",
+                    "name": "Chiral Phosphoric Acid Catalyzed Asymmetric Hydrolysis of Biaryl Oxazepines for the Synthesis of Axially Chiral Biaryl Amino Phenol Derivatives",
+                    "url": "https://doi.org/10.1002/anie.202306864",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.202306864"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Wei, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Li, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhao, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhou, Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wei, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, Y."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Yang, X."
+                      }
+                    ],
+                    "datePublished": "2023",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 42,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Atroposelective Access to 1,3-Oxazepine-Containing Bridged Biaryls via Carbene-Catalyzed Desymmetrization of Imines",
+                    "name": "Atroposelective Access to 1,3-Oxazepine-Containing Bridged Biaryls via Carbene-Catalyzed Desymmetrization of Imines",
+                    "url": "https://doi.org/10.1002/anie.202211977",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.202211977"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Yang, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wei, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wu, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhou, L."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2023",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 43,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Dual Ligand Enabled Non-Directed C−H Chalcogenation of Arenes and Heteroarenes",
+                    "name": "Dual Ligand Enabled Non-Directed C−H Chalcogenation of Arenes and Heteroarenes",
+                    "url": "https://doi.org/10.1021/jacs.2c02126",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.2c02126"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Sinha, S. K."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Panja, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Grover, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Hazra, P. S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Pandit, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Bairagi, Y."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, D."
+                      }
+                    ],
+                    "datePublished": "2022",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 44,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Programmable Selective Acylation of Saccharides Mediated by Carbene and Boronic Acid",
+                    "name": "Programmable Selective Acylation of Saccharides Mediated by Carbene and Boronic Acid",
+                    "url": "https://www.sciencedirect.com/science/article/abs/pii/S2451929422002170",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Lv, W-X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chen, H."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ho, C. C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wu, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, H."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Jin, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2022",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Chem"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 45,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Carbene-Catalyzed Enantioselective Sulfonylation of Enone Aryl Aldehydes: A New Mode of Breslow Intermediate Oxidation",
+                    "name": "Carbene-Catalyzed Enantioselective Sulfonylation of Enone Aryl Aldehydes: A New Mode of Breslow Intermediate Oxidation",
+                    "url": "https://doi.org/10.1021/jacs.1c13384",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.1c13384"
+                    },
+                    "sameAs": "https://pubs.acs.org/doi/10.1021/jacs.1c13384",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Deng, R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wu, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Mou, C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zheng, P."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2022",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 46,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Catalytic atroposelective synthesis of axially chiral benzonitriles via chirality control during bond dissociation and CN group formation",
+                    "name": "Catalytic atroposelective synthesis of axially chiral benzonitriles via chirality control during bond dissociation and CN group formation",
+                    "url": "https://doi.org/10.1038/s41467-021-27813-4",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s41467-021-27813-4"
+                    },
+                    "sameAs": "https://www.nature.com/articles/s41467-021-27813-4",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Lv, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Luo, G."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, Q."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Jin, Z."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2022",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nat. Commun."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 47,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Synthesis of C-glycosides by Ti-catalyzed stereoselective glycosyl radical functionalization",
+                    "name": "Synthesis of C-glycosides by Ti-catalyzed stereoselective glycosyl radical functionalization",
+                    "url": "https://doi.org/10.1016/j.chempr.2021.09.008",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1016/j.chempr.2021.09.008"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Jiang, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wang, Q."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Koh, M. J."
+                      }
+                    ],
+                    "datePublished": "2021",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Chem"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 48,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Enantioselective Modification of Sulfonamides and Sulfonamide-Containing Drugs via N-Heterocyclic Carbene Organic catalysis",
+                    "name": "Enantioselective Modification of Sulfonamides and Sulfonamide-Containing Drugs via N-Heterocyclic Carbene Organic catalysis",
+                    "url": "https://doi.org/10.1039/D1QO00212K",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1039/D1QO00212K"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Song, R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Majhi, P. K."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ng, P. L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Hao, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Xu, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tian, W."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhang, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Liu, H."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2021",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Org. Chem. Front."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 49,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Carbene-Catalyzed Activation of Remote Nitrogen Atoms of (benz)imidazole-derived aldimines for Enantioselective Synthesis of Heterocycles",
+                    "name": "Carbene-Catalyzed Activation of Remote Nitrogen Atoms of (benz)imidazole-derived aldimines for Enantioselective Synthesis of Heterocycles",
+                    "url": "https://doi.org/10.1002/anie.202016506",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.202016506"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Yang, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Xie Y."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Xu, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ren, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Mondal, B."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Zhou, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Tian, W."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Hao, L."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Jin, Z."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chi, Y. R."
+                      }
+                    ],
+                    "datePublished": "2021",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 50,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Solution-Phase Conformational/Vibrational Anharmonicity in Co-Monomer Incorporation Polyolefin Catalysis",
+                    "name": "Solution-Phase Conformational/Vibrational Anharmonicity in Co-Monomer Incorporation Polyolefin Catalysis",
+                    "url": "https://doi.org/10.1021/acs.jpca.2c04038",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acs.jpca.2c04038"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Lawniczak, J. J."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Christianson, M."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Bailey, B."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Bremer, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Barcia, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Mukhopadhyay, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Klosin, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Miller, T. F."
+                      }
+                    ],
+                    "datePublished": "2022",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Phys. Chem. A."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 51,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Phosphine-Phenoxide Nickel Catalysts for Ethylene/Acrylate Copolymerization: Olefin Coordination and Complex Isomerisation Studies Relevant to the Mechanism of Catalysis",
+                    "name": "Phosphine-Phenoxide Nickel Catalysts for Ethylene/Acrylate Copolymerization: Olefin Coordination and Complex Isomerisation Studies Relevant to the Mechanism of Catalysis",
+                    "url": "https://doi.org/10.1021/acs.organomet.2c00241",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acs.organomet.2c00241"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Shoshani, M. M."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Xiong, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Lawniczak, J. J."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Miller, T. F."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Agapie, T."
+                      }
+                    ],
+                    "datePublished": "2022",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Organometallics"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 52,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Electronic Structure of Super-Oxidized Radical Cationic Dodecaborate-Based Clusters",
+                    "name": "Electronic Structure of Super-Oxidized Radical Cationic Dodecaborate-Based Clusters",
+                    "url": "https://doi.org/10.1021/acs.jpca.1c03927",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/acs.jpca.1c03927"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Li. B."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Stauber, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Miller, T. F."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Spokoyny, A."
+                      }
+                    ],
+                    "datePublished": "2021",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Phys. Chem. A."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 53,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Efficient Copolymerization of Acrylate and Ethylene with Neutral P, O-Chelated Nickel Catalysts: Mechanistic Investigations of Monomer Insertion and Chelate Formation",
+                    "name": "Efficient Copolymerization of Acrylate and Ethylene with Neutral P, O-Chelated Nickel Catalysts: Mechanistic Investigations of Monomer Insertion and Chelate Formation",
+                    "url": "https://doi.org/10.1021/jacs.1c00566",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.1c00566"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Xiong, X."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Shoshani, M. M."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Spinney, H."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Nett, A."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Henderson, B."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Miller, T. F."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Agapie, T."
+                      }
+                    ],
+                    "datePublished": "2021",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 54,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "A Super-Oxidized Radical Cationic Icosahedral Boron Cluster",
+                    "name": "A Super-Oxidized Radical Cationic Icosahedral Boron Cluster",
+                    "url": "https://doi.org/10.1021/jacs.0c06159",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.0c06159"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Stauber, J. M."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Schwan, J."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Axtell, J. C."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Jung, D."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "McNicholas, B. J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Oyala, P. H."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Martinolich, A. J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Winkler, J. R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "See, K. A."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Miller, T. F."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Gray, H. B."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Spokoyny, A."
+                      }
+                    ],
+                    "datePublished": "2020",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 55,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Stereoretention in Styrene Heterodimerisation Promoted by One-Electron Oxidants",
+                    "name": "Stereoretention in Styrene Heterodimerisation Promoted by One-Electron Oxidants",
+                    "url": "https://doi.org/10.1039/D0SC03059G",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1039/D0SC03059G"
+                    },
+                    "author": [
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Paton, R. S."
+                      }
+                    ],
+                    "datePublished": "2020",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Chem. Sci."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 56,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Alkyne Linchpin Strategy for Drug:Pharmacophore Conjugation: Experimental and Computational Realization of a Meta-Selective Inverse Sonogashira Coupling",
+                    "name": "Alkyne Linchpin Strategy for Drug:Pharmacophore Conjugation: Experimental and Computational Realization of a Meta-Selective Inverse Sonogashira Coupling",
+                    "url": "https://doi.org/10.1021/jacs.9b10646",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1021/jacs.9b10646"
+                    },
+                    "sameAs": "https://pubs.acs.org/doi/abs/10.1021/jacs.9b10646",
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Porey, S."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Bhowmick, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Singh V. K."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Guin, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Paton, R. S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, D."
+                      }
+                    ],
+                    "datePublished": "2020",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "J. Am. Chem. Soc."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 57,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Palladium-Catalyzed Directed meta-Selective C−H Allylation of Arenes: Unactivated Internal Olefins as Allyl Surrogates",
+                    "name": "Palladium-Catalyzed Directed meta-Selective C−H Allylation of Arenes: Unactivated Internal Olefins as Allyl Surrogates",
+                    "url": "https://doi.org/10.1002/anie.201904608",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.201904608"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Achar, T. K."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Mondal, R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Shanavas M. S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maity, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Pal, N."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Paton, R. S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, D."
+                      }
+                    ],
+                    "datePublished": "2019",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 58,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Iterative Arylation of Amino Acids and Aliphatic Amines via δ-C(sp3)−H Activation: Experimental and Computational Exploration",
+                    "name": "Iterative Arylation of Amino Acids and Aliphatic Amines via δ-C(sp3)−H Activation: Experimental and Computational Exploration",
+                    "url": "https://doi.org/10.1002/anie.201900479",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/anie.201900479"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Guin, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Dolui, P."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Paul, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Singh, V. S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Pradhan, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chandrashekar, H. B."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Anjana, S. S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Paton, R. S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, D."
+                      }
+                    ],
+                    "datePublished": "2019",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Angew. Chem. Int. Ed."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 59,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Post-Translational Site-selective Protein Backbone α-Deuteration",
+                    "name": "Post-Translational Site-selective Protein Backbone α-Deuteration",
+                    "url": "https://doi.org/10.1038/s41589-018-0128-y",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1038/s41589-018-0128-y"
+                    },
+                    "author": [
+                      {
+                        "@type": "Person",
+                        "name": "Galan, S. R. G."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Wickens, J. R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Dadova, J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Ng, W.-L."
+                      },
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Simion, R. A."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Quinlan, R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Pires, E."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Paton, R. S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Caddick, S."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Chudasama, V."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Davis, B. G."
+                      }
+                    ],
+                    "datePublished": "2018",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "Nat. Chem. Biol."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 60,
+                  "item": {
+                    "@type": "ScholarlyArticle",
+                    "headline": "Multiscale Analysis of Enantioselectivity in Enzyme-catalysed 'Lethal Synthesis' using Projector-based Embedding",
+                    "name": "Multiscale Analysis of Enantioselectivity in Enzyme-catalysed 'Lethal Synthesis' using Projector-based Embedding",
+                    "url": "https://doi.org/10.1098/rsos.171390",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1098/rsos.171390"
+                    },
+                    "sameAs": "http://dx.doi.org/10.1098/rsos.171390",
+                    "author": [
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Bennie, S. J."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "van der Kamp, M. W."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Glowacki, D. R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Manby, F. R."
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Mulholland, A. J."
+                      }
+                    ],
+                    "datePublished": "2018",
+                    "isPartOf": {
+                      "@type": "Periodical",
+                      "name": "R. Soc. open sci."
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 61,
+                  "item": {
+                    "@type": "Chapter",
+                    "headline": "Mechanistic Insights on Palladium-Catalyzed C(sp2)-H functionalization from Theoretical Perspective",
+                    "name": "Mechanistic Insights on Palladium-Catalyzed C(sp2)-H functionalization from Theoretical Perspective",
+                    "url": "https://doi.org/10.1002/9783527834242.chf0155",
+                    "identifier": {
+                      "@type": "PropertyValue",
+                      "propertyID": "DOI",
+                      "value": "10.1002/9783527834242.chf0155"
+                    },
+                    "sameAs": "https://onlinelibrary.wiley.com/doi/epdf/10.1002/9783527834242.chf0155",
+                    "author": [
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      },
+                      {
+                        "@type": "Person",
+                        "name": "Maiti, D."
+                      }
+                    ],
+                    "datePublished": "2022",
+                    "isPartOf": {
+                      "@type": "Book",
+                      "name": "Handbook of C–H Functionalization"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 62,
+                  "item": {
+                    "@type": "Thesis",
+                    "headline": "Computational insights into organic and organometallic catalysis",
+                    "name": "Computational insights into organic and organometallic catalysis",
+                    "url": "https://ora.ox.ac.uk/objects/uuid:b6bc9e52-5968-46bd-b58c-29e590404bc0",
+                    "author": [
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      }
+                    ],
+                    "datePublished": "2019",
+                    "inSupportOf": "PhD Thesis",
+                    "sourceOrganization": {
+                      "@type": "CollegeOrUniversity",
+                      "name": "University of Oxford"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 63,
+                  "item": {
+                    "@type": "Thesis",
+                    "headline": "A Computational Investigation on the Oxyfunctionalization of Isobutane Using Methyl(trifluoromethyl)dioxirane",
+                    "name": "A Computational Investigation on the Oxyfunctionalization of Isobutane Using Methyl(trifluoromethyl)dioxirane",
+                    "url": "https://xinglong-zhang.github.io/docs/MSc_project_oxford.pdf",
+                    "author": [
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      }
+                    ],
+                    "datePublished": "2016",
+                    "inSupportOf": "MSc Project Report",
+                    "sourceOrganization": {
+                      "@type": "CollegeOrUniversity",
+                      "name": "University of Oxford"
+                    }
+                  }
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 64,
+                  "item": {
+                    "@type": "Thesis",
+                    "headline": "Projector-Based Embedding Calculations on Deprotonation of Fluoroacetyl-CoA by Citrate Synthase",
+                    "name": "Projector-Based Embedding Calculations on Deprotonation of Fluoroacetyl-CoA by Citrate Synthase",
+                    "url": "https://xinglong-zhang.github.io/docs/MSc_project_bristol.pdf",
+                    "author": [
+                      {
+                        "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+                      }
+                    ],
+                    "datePublished": "2016",
+                    "inSupportOf": "MSc Project Report",
+                    "sourceOrganization": {
+                      "@type": "CollegeOrUniversity",
+                      "name": "University of Bristol"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/publications.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://xinglong-zhang.github.io/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Publications",
+                "item": "https://xinglong-zhang.github.io/publications.html"
+              }
+            ]
           }
         ]
       }

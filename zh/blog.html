@@ -31,34 +31,188 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Blog",
-        "name": "章兴龙课题组学术博客",
-        "url": "https://xinglong-zhang.github.io/zh/blog.html",
-        "description": "章兴龙课题组的学术博客，分享量子化学、计算化学及技术教程，如def2基组与Pople基组比较及Git使用指南。",
-        "publisher": {
-          "@type": "Organization",
-          "name": "章兴龙课题组 @ 香港中文大学",
-          "url": "https://xinglong-zhang.github.io/",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "逸夫科学大楼",
-            "addressLocality": "沙田, 新界",
-            "addressRegion": "香港",
-            "addressCountry": "中国"
-          }
-        },
-        "blogPost": [
+        "@graph": [
           {
-            "@type": "BlogPosting",
-            "headline": "为什么在量子化学中def2基组比Pople基组更受欢迎？",
-            "url": "https://xinglong-zhang.github.io/blogs/blog1.html",
-            "description": "探讨量子化学中def2基组相较于Pople基组的优势和应用场景。"
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "inLanguage": ["en", "zh-Hans"],
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
           },
           {
-            "@type": "BlogPosting",
-            "headline": "Git教程：基本命令和场景",
-            "url": "https://xinglong-zhang.github.io/blogs/blog2.html",
-            "description": "介绍Git的基本命令和常见使用场景，适用于科研和技术开发。"
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "香港中文大学",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "香港中文大学化学系",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
+            }
+          },
+          {
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "description": "香港中文大学化学系章兴龙课题组，专注于计算化学与量子化学，研究有机及有机金属催化，开发自动化工具并应用机器学习技术。",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "香港中文大学逸夫科学大楼",
+              "addressLocality": "新界沙田",
+              "addressRegion": "香港",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "章兴龙",
+            "alternateName": "Xinglong Zhang",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "校长助理教授",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/zh/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "牛津大学",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "剑桥大学",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://xinglong-zhang.github.io/zh/blog.html#webpage",
+            "url": "https://xinglong-zhang.github.io/zh/blog.html",
+            "name": "学术博客 | 章兴龙课题组 @ 香港中文大学",
+            "inLanguage": "zh-Hans",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "章兴龙课题组学术博客，香港中文大学：探讨量子化学、计算化学及相关技术主题，如基组选择和Git教程。",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/zh/blog.html#breadcrumb"
+            },
+            "mainEntity": {
+              "@id": "https://xinglong-zhang.github.io/blog.html#blog"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/zh/blog.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://xinglong-zhang.github.io/zh/index.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "学术博客",
+                "item": "https://xinglong-zhang.github.io/zh/blog.html"
+              }
+            ]
+          },
+          {
+            "@type": "Blog",
+            "@id": "https://xinglong-zhang.github.io/blog.html#blog",
+            "name": "学术博客",
+            "url": "https://xinglong-zhang.github.io/blog.html",
+            "author": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "blogPost": [
+              {
+                "@type": "BlogPosting",
+                "@id": "https://xinglong-zhang.github.io/blogs/blog1.html#article",
+                "headline": "为什么在量子化学中def2基组比Pople基组更受欢迎？",
+                "url": "https://xinglong-zhang.github.io/blogs/blog1.html"
+              },
+              {
+                "@type": "BlogPosting",
+                "@id": "https://xinglong-zhang.github.io/blogs/blog2.html#article",
+                "headline": "Git教程：基本命令和场景",
+                "url": "https://xinglong-zhang.github.io/blogs/blog2.html"
+              }
+            ]
           }
         ]
       }

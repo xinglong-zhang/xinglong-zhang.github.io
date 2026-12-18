@@ -66,24 +66,183 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "研究课题 | 章兴龙课题组",
-        "description": "章兴龙课题组研究课题，香港中文大学，聚焦计算化学与催化化学，涵盖C–H官能化、有机催化不对称合成及机器学习原子间势应用。",
-        "url": "https://xinglong-zhang.github.io/zh/research.html",
-        "publisher": {
-          "@type": "Organization",
-          "name": "香港中文大学",
-          "url": "https://www.cuhk.edu.hk"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "章兴龙",
-          "email": "xinglong.zhang[AT]cuhk.edu.hk",
-          "affiliation": {
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "inLanguage": ["en", "zh-Hans"],
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "香港中文大学",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
+          },
+          {
             "@type": "Organization",
-            "name": "香港中文大学"
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "香港中文大学化学系",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
+            }
+          },
+          {
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "description": "香港中文大学化学系章兴龙课题组，专注于计算化学与量子化学，研究有机及有机金属催化，开发自动化工具并应用机器学习技术。",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "香港中文大学逸夫科学大楼",
+              "addressLocality": "新界沙田",
+              "addressRegion": "香港",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "章兴龙",
+            "alternateName": "Xinglong Zhang",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "校长助理教授",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/zh/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "牛津大学",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "剑桥大学",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://xinglong-zhang.github.io/zh/research.html#webpage",
+            "url": "https://xinglong-zhang.github.io/zh/research.html",
+            "name": "研究课题 | 章兴龙课题组 | 香港中文大学",
+            "inLanguage": "zh-Hans",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "章兴龙课题组研究课题，香港中文大学，聚焦计算化学与催化化学，涵盖C–H官能化、有机催化不对称合成及机器学习原子间势应用。",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/zh/research.html#breadcrumb"
+            },
+            "about": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "mentions": {
+              "@id": "https://xinglong-zhang.github.io/#chemsmart"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/zh/research.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://xinglong-zhang.github.io/zh/index.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "研究课题",
+                "item": "https://xinglong-zhang.github.io/zh/research.html"
+              }
+            ]
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://xinglong-zhang.github.io/#chemsmart",
+            "name": "CHEMSMART",
+            "description": "用于高效计算化学工作流程的化学模拟与建模自动化工具包。",
+            "codeRepository": "https://github.com/xinglong-zhang/chemsmart",
+            "url": "https://chemsmart.readthedocs.io/en/latest/",
+            "programmingLanguage": "Python",
+            "author": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "sameAs": ["https://doi.org/10.48550/arXiv.2508.20042"]
           }
-        }
+        ]
       }
     </script>
   </head>

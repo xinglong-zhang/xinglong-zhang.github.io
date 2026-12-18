@@ -67,34 +67,614 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "学习资源 | 章兴龙课题组",
-        "description": "章兴龙课题组学习资源，香港中文大学，提供量子化学、热力学、统计力学等本科及研究生学习材料，以及文献讨论内容。",
-        "url": "https://xinglong-zhang.github.io/zh/resources.html",
-        "publisher": {
-          "@type": "Organization",
-          "name": "香港中文大学",
-          "url": "https://www.cuhk.edu.hk"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "章兴龙",
-          "email": "xinglong.zhang[AT]cuhk.edu.hk",
-          "affiliation": {
-            "@type": "Organization",
-            "name": "香港中文大学"
-          }
-        },
-        "hasPart": [
+        "@graph": [
           {
-            "@type": "CreativeWork",
-            "name": "量子化学简介",
-            "url": "https://xinglong-zhang.github.io/resources/intro_qc.pdf"
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "inLanguage": ["en", "zh-Hans"],
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
           },
           {
-            "@type": "CreativeWork",
-            "name": "热力学方格的使用",
-            "url": "https://xinglong-zhang.github.io/resources/1_thermo_square.pdf"
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "香港中文大学",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
+            "sameAs": [
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "香港中文大学化学系",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
+            }
+          },
+          {
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "description": "香港中文大学化学系章兴龙课题组，专注于计算化学与量子化学，研究有机及有机金属催化，开发自动化工具并应用机器学习技术。",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "香港中文大学逸夫科学大楼",
+              "addressLocality": "新界沙田",
+              "addressRegion": "香港",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "章兴龙",
+            "alternateName": "Xinglong Zhang",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "校长助理教授",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/zh/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "牛津大学",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "剑桥大学",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://xinglong-zhang.github.io/zh/resources.html#webpage",
+            "url": "https://xinglong-zhang.github.io/zh/resources.html",
+            "name": "学习资源 | 章兴龙课题组 | 香港中文大学",
+            "inLanguage": "zh-Hans",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "章兴龙课题组学习资源，香港中文大学，提供量子化学、热力学、统计力学等本科及研究生学习材料，以及文献讨论内容。",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/zh/resources.html#breadcrumb"
+            },
+            "about": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "hasPart": [
+              {
+                "@type": "DigitalDocument",
+                "name": "SISSO：一种从海量候选描述符中识别最优低维描述符的压缩感知方法",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club38_jiayi_du_24112026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "高中生的计算化学实验：围绕并借助“Comp-Chem-Lab”开展的设计型研究",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club37_myraa_10112026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "用于加速有机合成中过渡态搜索的反应型机器学习势",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club36_tingting_liu_27102026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "密度泛函理论替代模型实现均相过渡金属催化反应能量景观的快速广泛计算评估",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club35_zixuan_gai_30092026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "更明智地预测产率：反应结果机器学习的良好实践",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club34_lewen_wang_15092026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "镍催化远程取代醇类化合物",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club33_kenyon_chow_01092026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "透過決策變換器規劃多步化學合成路徑",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club32_ryan_leung_24082026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "机器学习高精度能量守恒分子力场",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club31_jiseung_hong_07082026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "一种用于抗生素发现的深度学习方法",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club30_andrei_macrineanu_10072026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "面向计算化学家的自动化工作流综述",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club29_huiwen_tan_10072026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "重新思考有机化合物中诱导效应的性质和程度",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club28_thomas_yeung_18062026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "基于 Python 的开源版 ChemShell 多尺度量子力学 / 分子力学（QM/MM）计算环境重构",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club27_jingyi_liu_04062026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "预测复杂配体-金属架构的混合计算策略",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club26_zihan_li_21052026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "gmx_ffconv：一个快速，用户友好的半自动全原子力场转换器，用于gromac",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club25_aixin_han_11052026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "用于从头分子生成的机器学习：综合综述",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club24_lewen_wang_23042026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "AiiDA: 面向计算科学的自动化交互式基础设施和数据库",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club23_huiwen_tan_09042026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "力的暗黑面：评估原子尺度机器学习的非保守力模型",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club22_jingyi_liu_26032026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "来自稀疏数据的可转移对映选择性模型",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club21_zihan_li_03122026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "基于生成式AI的高熵催化剂实用逆向设计方法",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club20_lewen_wang_26022026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "管理计算化学大数据问题：ioChem-BD平台",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club19_huiwen_tan_29012026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "基于第一性原理的蛋白质分子动力学表征：AI2BMD 方法",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club18_jingyi_liu_16012026.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "大语言模型引导的自动化反应路径探索",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club17_lewen_wang_03112025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "用于数据高效且精确原子间势的 E(3)-等变图神经网",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club16_huiwen_tan_13102025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Auto-QChem：面向有机分子的DFT计算生成与存储自动化工作流",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club15_jingyi_liu_29092025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "UMA：原子通用模型系列",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club14_yu_xie_25082025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "使用扩散变换器采样三维分子构象体",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club13_summing_cho_11082025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "构建和解释化学机器学习模型：基于硼的路易斯酸的探索与设计实例",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club12_zihan_li_07252025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "利用深度神经网络对多电子薛定谔方程进行从头算求解",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club11_huiwen_tan_11072025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "Chemception：无需专业化学知识的神经网络，性能媲美传统QSAR/QSPR模型",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club10_lewen_wang_04072025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "比较SMILES和SELFIES分词技术以增强化学语言建模",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club9_summing_cho_27062025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "通过文本提取和机器学习从科学文献中获得的材料合成见解",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club8_isha_kumari_20062025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "利用大语言模型进行预测性化学研究",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club7_ansh_arora_30052025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "使用大语言模型从聚合物文献中提取数据",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club6_zihan_li_23052025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "大语言模型在分子属性预测中的科学发现应用",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club5_jingyi_liu_16052025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "面向基于深度学习预测核磁共振化学位移的统一基准与框架",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club4_zihan_li_02052025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "基于ResNet与UNet结合的深度学习模型的基线校正方法",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club3_jingyi_liu_25042025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "化学中的大型语言模型和自主代理的回顾",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club2_huiwen_tan_18042025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "一个由大型语言模型驱动的端到端化学合成开发平台",
+                "url": "https://xinglong-zhang.github.io/resources/journal_club/journal_club1_zihan_li_11042025.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "量子化学简介",
+                "url": "https://xinglong-zhang.github.io/resources/intro_qc.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "热力学方格的使用",
+                "url": "https://xinglong-zhang.github.io/resources/1_thermo_square.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "热力学快速总结",
+                "url": "https://xinglong-zhang.github.io/resources/1_thermodynamics_summary.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "量子力学简要介绍",
+                "url": "https://xinglong-zhang.github.io/resources/1_qm.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "统计力学第一部分",
+                "url": "https://xinglong-zhang.github.io/resources/2_statmech.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "厄米算符",
+                "url": "https://xinglong-zhang.github.io/resources/hermitian_operators.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "变分原理",
+                "url": "https://xinglong-zhang.github.io/resources/variational_principle.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "本征方程",
+                "url": "https://xinglong-zhang.github.io/resources/secular_equations.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "特殊系统的Hückel理论",
+                "url": "https://xinglong-zhang.github.io/resources/huckel.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "分子振动及其与Hückel问题的相似性",
+                "url": "https://xinglong-zhang.github.io/resources/vibrations.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "向量",
+                "url": "https://xinglong-zhang.github.io/resources/vectors.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "DigitalDocument",
+                "name": "准刚性转子-谐振子近似",
+                "url": "https://xinglong-zhang.github.io/resources/qausi_RRHO.pdf",
+                "encodingFormat": "application/pdf",
+                "author": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/zh/resources.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://xinglong-zhang.github.io/zh/index.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "学习资源",
+                "item": "https://xinglong-zhang.github.io/zh/resources.html"
+              }
+            ]
           }
         ]
       }

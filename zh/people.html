@@ -31,89 +31,278 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "章兴龙课题组",
-        "url": "https://xinglong-zhang.github.io/zh/people.html",
-        "description": "章兴龙课题组团队成员，香港中文大学，专注于计算化学与机器学习研究，成员包括首席研究员、研究生、本科生、实习生及合作老师。",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "逸夫科学大楼",
-          "addressLocality": "沙田, 新界",
-          "addressRegion": "香港",
-          "addressCountry": "中国"
-        },
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "email": "xinglong.zhang[AT]cuhk.edu.hk",
-          "contactType": "General Inquiries"
-        },
-        "member": [
+        "@graph": [
           {
-            "@type": "Person",
-            "name": "章兴龙",
-            "jobTitle": "校长助理教授",
-            "email": "xinglong.zhang[AT]cuhk.edu.hk",
+            "@type": "WebSite",
+            "@id": "https://xinglong-zhang.github.io/#website",
+            "url": "https://xinglong-zhang.github.io/",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "inLanguage": ["en", "zh-Hans"],
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.cuhk.edu.hk/#organization",
+            "name": "香港中文大学",
+            "alternateName": "CUHK",
+            "url": "https://www.cuhk.edu.hk/",
             "sameAs": [
-              "https://chem.cuhk.edu.hk/zxl/",
-              "https://twitter.com/XZhangChem",
-              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
-              "https://orcid.org/0000-0003-1698-692X",
-              "https://github.com/xinglong-zhang"
+              "https://en.wikipedia.org/wiki/Chinese_University_of_Hong_Kong"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://chem.cuhk.edu.hk/#organization",
+            "name": "香港中文大学化学系",
+            "url": "https://chem.cuhk.edu.hk/",
+            "parentOrganization": {
+              "@id": "https://www.cuhk.edu.hk/#organization"
+            }
+          },
+          {
+            "@type": "ResearchOrganization",
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "name": "章兴龙课题组",
+            "alternateName": ["Zhang Lab", "Zhang Group", "Xinglong Zhang Lab"],
+            "description": "香港中文大学化学系章兴龙课题组，专注于计算化学与量子化学，研究有机及有机金属催化，开发自动化工具并应用机器学习技术。",
+            "url": "https://xinglong-zhang.github.io/",
+            "logo": "https://xinglong-zhang.github.io/images/logo/zhang_logo.png",
+            "image": "https://xinglong-zhang.github.io/images/group_pic.jpeg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "香港中文大学逸夫科学大楼",
+              "addressLocality": "新界沙田",
+              "addressRegion": "香港",
+              "addressCountry": "HK"
+            },
+            "parentOrganization": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "founder": {
+              "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+            },
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
             ]
           },
           {
             "@type": "Person",
-            "name": "李子涵",
-            "jobTitle": "博士二年级",
-            "email": "zihan.li[AT]link.cuhk.edu.hk"
+            "@id": "https://xinglong-zhang.github.io/#xinglong-zhang",
+            "name": "章兴龙",
+            "alternateName": "Xinglong Zhang",
+            "givenName": "Xinglong",
+            "familyName": "Zhang",
+            "honorificPrefix": "Dr.",
+            "jobTitle": "校长助理教授",
+            "image": "https://xinglong-zhang.github.io/images/people/xinglong.jpg",
+            "url": "https://xinglong-zhang.github.io/zh/about.html",
+            "worksFor": {
+              "@id": "https://chem.cuhk.edu.hk/#organization"
+            },
+            "affiliation": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#lab"
+              },
+              {
+                "@id": "https://www.cuhk.edu.hk/#organization"
+              }
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "牛津大学",
+                "url": "https://www.ox.ac.uk/"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "剑桥大学",
+                "url": "https://www.cam.ac.uk/"
+              }
+            ],
+            "knowsAbout": [
+              "计算化学",
+              "量子化学",
+              "密度泛函理论",
+              "反应机理",
+              "有机催化",
+              "有机金属催化",
+              "不对称催化",
+              "机器学习原子间势",
+              "计算化学自动化"
+            ],
+            "sameAs": [
+              "https://chem.cuhk.edu.hk/zxl/",
+              "https://orcid.org/0000-0003-1698-692X",
+              "https://scholar.google.co.uk/citations?hl=en&user=3XhNj60AAAAJ",
+              "https://github.com/xinglong-zhang",
+              "https://twitter.com/XZhangChem",
+              "https://academictree.org/chemistry/tree.php?pid=685436"
+            ]
           },
           {
-            "@type": "Person",
-            "name": "刘婧怡",
-            "jobTitle": "博士二年级",
-            "email": "jingyi.liu[AT]link.cuhk.edu.hk"
+            "@type": "AboutPage",
+            "@id": "https://xinglong-zhang.github.io/zh/people.html#webpage",
+            "url": "https://xinglong-zhang.github.io/zh/people.html",
+            "name": "团队成员 | 章兴龙课题组 @ 香港中文大学",
+            "inLanguage": "zh-Hans",
+            "isPartOf": {
+              "@id": "https://xinglong-zhang.github.io/#website"
+            },
+            "publisher": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "description": "章兴龙课题组团队成员，香港中文大学：认识我们的首席研究员、研究生、本科生、实习生及合作老师，专注于计算化学研究。",
+            "breadcrumb": {
+              "@id": "https://xinglong-zhang.github.io/zh/people.html#breadcrumb"
+            },
+            "about": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            },
+            "mainEntity": {
+              "@id": "https://xinglong-zhang.github.io/#lab"
+            }
           },
           {
-            "@type": "Person",
-            "name": "刘婷婷",
-            "jobTitle": "博士一年级",
-            "email": "1155277450[AT]link.cuhk.edu.hk"
+            "@type": "BreadcrumbList",
+            "@id": "https://xinglong-zhang.github.io/zh/people.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "首页",
+                "item": "https://xinglong-zhang.github.io/zh/index.html"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "团队成员",
+                "item": "https://xinglong-zhang.github.io/zh/people.html"
+              }
+            ]
           },
           {
-            "@type": "Person",
-            "name": "盖子萱",
-            "jobTitle": "博士一年级",
-            "email": "Zixuan.Gai[AT]link.cuhk.edu.hk"
-          },
-          {
-            "@type": "Person",
-            "name": "曹心铭",
-            "jobTitle": "本科四年级",
-            "email": "1155176719[AT]link.cuhk.edu.hk"
-          },
-          {
-            "@type": "Person",
-            "name": "王乐文",
-            "jobTitle": "访问学生",
-            "email": "25480413[AT]life.hkbu.edu.hk"
-          },
-          {
-            "@type": "Person",
-            "name": "梁梓賢",
-            "jobTitle": "本科一年级（实习生）",
-            "email": "1155259850[AT]link.cuhk.edu.hk"
-          },
-          {
-            "@type": "Person",
-            "name": "洪志昇",
-            "jobTitle": "本科四年级（实习生）",
-            "email": "jiseung0603[AT]gmail.com"
-          },
-          {
-            "@type": "Person",
-            "name": "李智弘",
-            "jobTitle": "本科二年级（实习生）",
-            "email": "1155236041[AT]link.cuhk.edu.hk"
+            "@id": "https://xinglong-zhang.github.io/#lab",
+            "member": [
+              {
+                "@id": "https://xinglong-zhang.github.io/#xinglong-zhang"
+              },
+              {
+                "@type": "Person",
+                "name": "杜家毅",
+                "jobTitle": "博士后（李健斌课题组联合培养）",
+                "image": "https://xinglong-zhang.github.io/images/people/jiayi.jpg",
+                "url": "https://jaydu1996.github.io/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "李子涵",
+                "jobTitle": "博士二年级",
+                "image": "https://xinglong-zhang.github.io/images/people/zihan.jpg",
+                "url": "https://zihanl1.github.io/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "刘婧怡",
+                "jobTitle": "博士二年级",
+                "image": "https://xinglong-zhang.github.io/images/people/jingyi.jpg",
+                "url": "https://liu-jing-yi.github.io/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "盖子萱",
+                "jobTitle": "博士一年级",
+                "image": "https://xinglong-zhang.github.io/images/people/Zixuan.jpg",
+                "url": "https://laurag172213-bit.github.io/personal-website/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "刘婷婷",
+                "jobTitle": "博士一年级",
+                "image": "https://xinglong-zhang.github.io/images/people/ltt.jpg",
+                "url": "https://tintt0.github.io/personal-website/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "王乐文",
+                "jobTitle": "访问学生（香港浸会大学汪君教授指导）",
+                "image": "https://xinglong-zhang.github.io/images/people/leweng.jpg",
+                "url": "https://lewen-wangcc.github.io/",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "洪志昇",
+                "jobTitle": "本科四年级",
+                "image": "https://xinglong-zhang.github.io/images/people/hongjs.png",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "李智弘",
+                "jobTitle": "本科三年级",
+                "image": "https://xinglong-zhang.github.io/images/people/Michael.jpg",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "周锟洋",
+                "jobTitle": "本科一年级",
+                "image": "https://xinglong-zhang.github.io/images/people/Kenyon.jpg",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Myraa Khemlani",
+                "jobTitle": "高二学生",
+                "image": "https://xinglong-zhang.github.io/images/people/myraa.jpeg",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              },
+              {
+                "@type": "Person",
+                "name": "Aaryav Khaderia",
+                "jobTitle": "高一學生",
+                "image": "https://xinglong-zhang.github.io/images/people/aaryav.jpeg",
+                "memberOf": {
+                  "@id": "https://xinglong-zhang.github.io/#lab"
+                }
+              }
+            ]
           }
         ]
       }

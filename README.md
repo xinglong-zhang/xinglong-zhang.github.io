@@ -116,6 +116,11 @@ git checkout -b <short-descriptive-name>    # e.g. add-new-member, update-public
   # then open http://localhost:8000
   ```
 
+- For HTML editing with a live preview, you can use an editor such as
+  [Phoenix Code](https://phcode.io/) (the successor to Brackets,
+  brackets.io). Open the repository folder in it and use **Live Preview**:
+  the page in the preview updates as you edit and save.
+
 - Put images in `images/` and PDFs in `pubs/` or `docs/`. Use lowercase,
   descriptive filenames without spaces, and compress large images and PDFs
   before adding them.
@@ -129,6 +134,16 @@ make fmt     # format with Prettier
 make lint    # lint with HTMLHint
 make help    # list all targets
 ```
+
+Each page has a `<script type="application/ld+json">` block of schema.org
+structured data for search engines. Don't edit it by hand: after you change
+publications, people, gallery, resources or blog posts, regenerate it with
+
+```bash
+make jsonld
+```
+
+which runs `scripts/update_jsonld.py` on every page and then formats the result.
 
 ### 5. Commit and push
 
