@@ -128,11 +128,13 @@ git checkout -b <short-descriptive-name>    # e.g. add-new-member, update-public
 
 - Put images in `images/` and PDFs in `pubs/` or `docs/`. Use short, lowercase
   names with underscores, and `.jpg` rather than `.jpeg`:
-  - Papers: `<journal><year>_<topic>`, shared by all files of one paper, e.g.
-    `pubs/jacs2020_alkyne.pdf`, `pubs/jacs2020_alkyne_si.pdf` (SI),
-    `pubs/ncomms2025_bcb_review.pdf` (peer review file) and
-    `pubs/xyz/jacs2020_alkyne.zip` (structures)
-  - Covers: `<journal><year>_<issue>`, e.g. `pubs/covers/jacs2025_34.jpg`
+  - Papers: `<journal><year><volume>_<three_topic_words>`, shared by all files of
+    one paper, e.g. `pubs/chemsci202011_styrene_radical_heterodimerisation.pdf`, the same
+    name with `_si.pdf` (SI) or `_review.pdf` (peer review file), and
+    `pubs/xyz/chemsci202011_styrene_radical_heterodimerisation.zip` (structures). Leave out
+    the volume until the paper has one.
+  - Covers: `<journal><year>_<issue>.jpg`, as printed on the cover, with
+    two-digit issues, e.g. `pubs/covers/jacs2020_08.jpg`
   - Journal club: `jc<number>_<yyyymmdd>_<first name>.pdf`
   - Photos: `<event>_<number>.jpg`, e.g. `images/visits/wuhan_1.jpg`
 - JPEG and PNG images and PDFs are compressed for you when you commit, so keep
