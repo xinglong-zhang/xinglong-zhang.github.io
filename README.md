@@ -128,13 +128,13 @@ git checkout -b <short-descriptive-name>    # e.g. add-new-member, update-public
 
 - Put images in `images/` and PDFs in `pubs/` or `docs/`. Use short, lowercase
   names with underscores, and `.jpg` rather than `.jpeg`:
-  - Papers: `<journal><year><volume>_<three_topic_words>`, shared by all files of
+  - Papers: `<journal>_<year>_<volume>_<three_topic_words>`, shared by all files of
     one paper. Leave out the volume until the paper has one. For example:
-    - `pubs/chem20228_selective_saccharide_acylation.pdf` (article)
-    - `pubs/chem20228_selective_saccharide_acylation_si.pdf` (SI; use `_review`
+    - `pubs/chem_2022_8_selective_saccharide_acylation.pdf` (article)
+    - `pubs/chem_2022_8_selective_saccharide_acylation_si.pdf` (SI; use `_review`
       for a peer review file)
-    - `pubs/xyz/chem20228_selective_saccharide_acylation.zip` (structures)
-    - `pubs/covers/chem20228_selective_saccharide_acylation.jpg` (cover shown
+    - `pubs/xyz/chem_2022_8_selective_saccharide_acylation.zip` (structures)
+    - `pubs/covers/chem_2022_8_selective_saccharide_acylation.jpg` (cover shown
       with the paper)
   - Journal club: `jc<number>_<yyyymmdd>_<first name>.pdf`
   - Photos: `<event>_<number>.jpg`, e.g. `images/visits/wuhan_1.jpg`
