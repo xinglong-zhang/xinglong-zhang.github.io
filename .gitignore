@@ -17,3 +17,6 @@ build/
 # Temporary files
 *.bak
 *.tmp
+
+# Python cache
+__pycache__/

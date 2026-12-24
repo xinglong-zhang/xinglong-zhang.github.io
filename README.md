@@ -77,12 +77,15 @@ From then on, each `git commit` runs the hooks in `.pre-commit-config.yaml`:
 
 - `scripts/compress_pdfs.py` shrinks newly added or changed PDFs, and keeps the
   smaller file only if every page still matches the original
+- `scripts/compress_images.py` scales down newly added or changed JPEG and PNG
+  images to the size the site needs, and removes camera metadata such as GPS
+  location
 - `make fmt` formats HTML, CSS and JS with Prettier
 - `make lint` checks HTML with HTMLHint
 - `make clean` deletes temporary files (`*.bak`, `*~`, `node_modules`, ...)
 
-If Prettier or the PDF script changes any file, the commit stops. Check the changes, stage them
-and commit again:
+If Prettier or a compression script changes any file, the commit stops. Check
+the changes, stage them and commit again:
 
 ```bash
 git add -u
@@ -124,8 +127,10 @@ git checkout -b <short-descriptive-name>    # e.g. add-new-member, update-public
   the page in the preview updates as you edit and save.
 
 - Put images in `images/` and PDFs in `pubs/` or `docs/`. Use lowercase,
-  descriptive filenames without spaces, and compress large images before adding
-  them. PDFs are compressed for you when you commit.
+  descriptive filenames without spaces. JPEG and PNG images and PDFs are
+  compressed for you when you commit, so keep your own copy of any original you
+  need at full size. The size limit for each image folder is set in
+  `scripts/compress_images.py`.
 - Keep the style of the existing pages (header, navigation bar, footer).
 - When you add a new page, link it from the navigation bar where needed.
 

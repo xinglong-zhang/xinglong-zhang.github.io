@@ -15,7 +15,6 @@ If neither passes, or the saving is small, the original is left untouched.
 import itertools
 import os
 import shutil
-import subprocess
 import sys
 import tempfile
 import zlib
@@ -23,6 +22,7 @@ from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
 import pymupdf
+from compress_common import block_diff, human_size, staged_files
 from PIL import Image
 
 MIN_SAVING = 0.10  # replace only if at least 10% ...
@@ -34,19 +34,6 @@ MARKER = "PdfCompressedBy"  # stops a file from being compressed twice
 
 pymupdf.TOOLS.mupdf_display_errors(False)
 pymupdf.TOOLS.mupdf_display_warnings(False)
-
-
-def mb(size):
-    return f"{size / 2**20:.1f} MB"
-
-
-def block_diff(a, b):
-    """Largest mean difference in any 16x16 block of two RGB arrays."""
-    d = np.abs(a.astype(np.int16) - b.astype(np.int16))
-    h, w = d.shape[:2]
-    d = np.pad(d, ((0, -h % 16), (0, -w % 16), (0, 0)))
-    blocks = d.reshape(d.shape[0] // 16, 16, d.shape[1] // 16, 16, 3)
-    return float(blocks.mean((1, 3)).max())
 
 
 def is_marked(doc):
@@ -194,23 +181,13 @@ def process(path, pool, tmp):
             notes.append(f"{name}: {problem}")
             continue
         shutil.copyfile(candidate, path)
-        print(f"{path}: {mb(old_size)} -> {mb(new_size)} ({name}, {pages} pages checked)")
+        print(f"{path}: {human_size(old_size)} -> {human_size(new_size)} ({name}, {pages} pages checked)")
         return True
 
-    print(f"{path}: left at {mb(old_size)} ({'; '.join(notes)})")
+    print(f"{path}: left at {human_size(old_size)} ({'; '.join(notes)})")
     if old_size > LARGE_FILE:
         print("  Still large: consider GitHub Releases or Zenodo instead.")
     return False
-
-
-def staged_files():
-    """Paths added or changed in the git index, relative to the repo root."""
-    out = subprocess.run(
-        ["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR", "-z"],
-        check=True,
-        capture_output=True,
-    ).stdout
-    return set(os.fsdecode(out).split("\0"))
 
 
 def main(paths):

@@ -9,6 +9,14 @@ repos:
         files: (?i)\.pdf$
         require_serial: true
         verbose: true
+      - id: compress-images
+        name: Compress new images
+        entry: python scripts/compress_images.py
+        language: python
+        additional_dependencies: [pymupdf==2.3, numpy==2.5.5, pillow==13.0.0]
+        files: (?i)\.(jpe?g|png)$
+        require_serial: true
+        verbose: true
       - id: make-fmt
         name: Run make fmt
         entry: make fmt
