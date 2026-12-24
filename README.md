@@ -10,20 +10,20 @@ step: whatever is merged into `main` goes live.
 
 ## Repository layout
 
-| Path                                 | Contents                                       |
-| ------------------------------------ | ---------------------------------------------- |
-| `index.html`                         | Home page                                      |
-| `about.html`, `people.html`          | Lab and member pages                           |
-| `research.html`, `publications.html` | Research overview and publication list         |
-| `teaching.html`, `resources.html`    | Teaching and resources                         |
-| `blog.html`, `blogs/`                | Blog index and individual posts                |
-| `gallery.html`, `poster.html`        | Gallery and posters                            |
-| `openings.html`                      | Open positions                                 |
-| `style.css`                          | Site-wide stylesheet                           |
-| `images/`, `videos/`, `movies/`      | Media assets                                   |
-| `pubs/`                              | Paper PDFs and supporting information          |
-| `docs/`, `resources/`                | Other documents (e.g. journal club materials)  |
-| `sitemap.xml`                        | Sitemap (updated by a GitHub Actions workflow) |
+| Path                                 | Contents                                      |
+| ------------------------------------ | --------------------------------------------- |
+| `index.html`                         | Home page                                     |
+| `about.html`, `people.html`          | Lab and member pages                          |
+| `research.html`, `publications.html` | Research overview and publication list        |
+| `teaching.html`, `resources.html`    | Teaching and resources                        |
+| `blog.html`, `blogs/`                | Blog index and individual posts               |
+| `gallery.html`, `poster.html`        | Gallery and posters                           |
+| `openings.html`                      | Open positions                                |
+| `style.css`                          | Site-wide stylesheet                          |
+| `images/`, `videos/`, `movies/`      | Media assets                                  |
+| `pubs/`                              | Paper PDFs and supporting information         |
+| `docs/`, `resources/`                | Other documents (e.g. journal club materials) |
+| `sitemap.xml`                        | Sitemap (updated by a pre-commit hook)        |
 
 ## Prerequisites
 
@@ -82,6 +82,8 @@ From then on, each `git commit` runs the hooks in `.pre-commit-config.yaml`:
   location
 - `make fmt` formats HTML, CSS and JS with Prettier
 - `make lint` checks HTML with HTMLHint
+- `scripts/update_sitemap.py` adds new pages and PDFs to `sitemap.xml`, and
+  stages it for you
 - `make clean` deletes temporary files (`*.bak`, `*~`, `node_modules`, ...)
 
 If Prettier or a compression script changes any file, the commit stops. Check
