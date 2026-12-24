@@ -35,3 +35,10 @@ repos:
         language: system
         files: ""
         pass_filenames: false
+      - id: update-sitemap
+        name: Update sitemap.xml
+        entry: python3 scripts/update_sitemap.py
+        language: system
+        always_run: true
+        pass_filenames: false
+        verbose: true

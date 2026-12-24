@@ -31,6 +31,10 @@ jsonld:           ## Regenerate the JSON-LD structured data in every page.
 	python3 scripts/update_jsonld.py
 	$(ENV_PREFIX)npx prettier --write --log-level warn "**/*.html"
 
+.PHONY: sitemap
+sitemap:          ## Update sitemap.xml with the current pages and PDFs.
+	python3 scripts/update_sitemap.py
+
 # === Testing ===
 
 .PHONY: test
