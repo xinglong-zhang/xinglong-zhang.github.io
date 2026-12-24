@@ -75,11 +75,13 @@ pre-commit install
 
 From then on, each `git commit` runs the hooks in `.pre-commit-config.yaml`:
 
+- `scripts/compress_pdfs.py` shrinks newly added or changed PDFs, and keeps the
+  smaller file only if every page still matches the original
 - `make fmt` formats HTML, CSS and JS with Prettier
 - `make lint` checks HTML with HTMLHint
 - `make clean` deletes temporary files (`*.bak`, `*~`, `node_modules`, ...)
 
-If Prettier changes any file, the commit stops. Check the changes, stage them
+If Prettier or the PDF script changes any file, the commit stops. Check the changes, stage them
 and commit again:
 
 ```bash
@@ -122,8 +124,8 @@ git checkout -b <short-descriptive-name>    # e.g. add-new-member, update-public
   the page in the preview updates as you edit and save.
 
 - Put images in `images/` and PDFs in `pubs/` or `docs/`. Use lowercase,
-  descriptive filenames without spaces, and compress large images and PDFs
-  before adding them.
+  descriptive filenames without spaces, and compress large images before adding
+  them. PDFs are compressed for you when you commit.
 - Keep the style of the existing pages (header, navigation bar, footer).
 - When you add a new page, link it from the navigation bar where needed.
 

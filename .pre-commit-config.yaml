@@ -1,6 +1,14 @@
 repos:
   - repo: local
     hooks:
+      - id: compress-pdfs
+        name: Compress new PDFs
+        entry: python scripts/compress_pdfs.py
+        language: python
+        additional_dependencies: [pymupdf==2.3, numpy==2.5.5, pillow==13.0.0]
+        files: (?i)\.pdf$
+        require_serial: true
+        verbose: true
       - id: make-fmt
         name: Run make fmt
         entry: make fmt
