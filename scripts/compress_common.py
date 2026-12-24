@@ -20,9 +20,12 @@ def block_diff(a, b):
 
 
 def staged_files():
-    """Paths added or changed in the git index, relative to the repo root."""
+    """Paths added or changed in the git index, relative to the repo root.
+
+    Files that were only renamed are left out.
+    """
     out = subprocess.run(
-        ["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR", "-z"],
+        ["git", "diff", "--cached", "--name-only", "-M100%", "--diff-filter=ACM", "-z"],
         check=True,
         capture_output=True,
     ).stdout
