@@ -126,10 +126,17 @@ git checkout -b <short-descriptive-name>    # e.g. add-new-member, update-public
   brackets.io). Open the repository folder in it and use **Live Preview**:
   the page in the preview updates as you edit and save.
 
-- Put images in `images/` and PDFs in `pubs/` or `docs/`. Use lowercase,
-  descriptive filenames without spaces. JPEG and PNG images and PDFs are
-  compressed for you when you commit, so keep your own copy of any original you
-  need at full size. The size limit for each image folder is set in
+- Put images in `images/` and PDFs in `pubs/` or `docs/`. Use short, lowercase
+  names with underscores, and `.jpg` rather than `.jpeg`:
+  - Papers: `<journal><year>_<topic>`, shared by all files of one paper, e.g.
+    `pubs/jacs2020_alkyne.pdf`, `pubs/jacs2020_alkyne_si.pdf` (SI),
+    `pubs/ncomms2025_bcb_review.pdf` (peer review file) and
+    `pubs/xyz/jacs2020_alkyne.zip` (structures)
+  - Covers: `<journal><year>_<issue>`, e.g. `pubs/covers/jacs2025_34.jpg`
+  - Journal club: `jc<number>_<yyyymmdd>_<first name>.pdf`
+  - Photos: `<event>_<number>.jpg`, e.g. `images/visits/wuhan_1.jpg`
+- JPEG and PNG images and PDFs are compressed for you when you commit, so keep
+  your own copy of any original you need at full size. The size limit for each image folder is set in
   `scripts/compress_images.py`.
 - Keep the style of the existing pages (header, navigation bar, footer).
 - When you add a new page, link it from the navigation bar where needed.
