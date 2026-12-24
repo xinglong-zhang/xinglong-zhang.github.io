@@ -32,7 +32,8 @@ You need:
 - [Git](https://git-scm.com/)
 - [Node.js](https://nodejs.org/) (provides `npx`, used to run
   [Prettier](https://prettier.io/) and [HTMLHint](https://htmlhint.com/))
-- [pre-commit](https://pre-commit.com/) (Python package)
+- [Python 3](https://www.python.org/) and [pre-commit](https://pre-commit.com/)
+  (a Python package)
 - `make`
 
 Optional: if a conda environment named `htmlenv` exists, the `Makefile` runs
@@ -82,8 +83,8 @@ From then on, each `git commit` runs the hooks in `.pre-commit-config.yaml`:
   location
 - `make fmt` formats HTML, CSS and JS with Prettier
 - `make lint` checks HTML with HTMLHint
-- `scripts/update_sitemap.py` adds new pages and PDFs to `sitemap.xml`, and
-  stages it for you
+- `scripts/update_sitemap.py` adds new pages and PDFs to `sitemap.xml`, removes
+  deleted ones, and includes the updated file in your commit
 - `make clean` deletes temporary files (`*.bak`, `*~`, `node_modules`, ...)
 
 If Prettier or a compression script changes any file, the commit stops. Check
@@ -144,6 +145,8 @@ git checkout -b <short-descriptive-name>    # e.g. add-new-member, update-public
   your own copy of any original you need at full size. The size limit for each image folder is set in
   `scripts/compress_images.py`.
 - Keep the style of the existing pages (header, navigation bar, footer).
+- Give every image a short description, e.g.
+  `<img src="images/visits/wuhan_1.jpg" alt="Talk in Wuhan, Dec 2024" />`.
 - When you add a new page, link it from the navigation bar where needed.
 
 You can also format and lint by hand at any time:
@@ -163,6 +166,13 @@ make jsonld
 ```
 
 which runs `scripts/update_jsonld.py` on every page and then formats the result.
+
+Don't edit `sitemap.xml` by hand either: it is updated when you commit. If it has
+a merge conflict, accept either version and regenerate it with
+
+```bash
+make sitemap
+```
 
 ### 5. Commit and push
 
