@@ -634,17 +634,22 @@ def build(rel, src):
                 {
                     "@type": "JobPosting",
                     "@id": url + "#postdoc",
-                    "title": "Postdoctoral Researcher in Computational Chemistry",
+                    "title": "Postdoctoral Researcher in Computational Chemistry and Machine Learning",
                     "description": (
                         "<p>Zhang Lab at The Chinese University of Hong Kong "
-                        "seeks a highly motivated postdoctoral researcher to "
-                        "work at the intersection of computational chemistry "
-                        "and machine learning. Computational catalysis and "
-                        "programming experience are required. Outstanding "
-                        "candidates will be nominated for the RGC "
-                        "Postdoctoral Fellowship Scheme.</p>"
+                        "seeks one postdoctoral researcher in computational "
+                        "chemistry/machine learning to lead and support "
+                        "projects in computational catalysis, machine learning "
+                        "and software development, work with experimental "
+                        "collaborators and help mentor students. A PhD in "
+                        "chemistry (or engineering/computer science) and "
+                        "experience with computational chemistry and Python "
+                        "programming are required; machine learning experience "
+                        "is a plus. The initial contract is for up to one "
+                        "year, renewable subject to performance and mutual "
+                        "agreement.</p>"
                     ),
-                    "datePosted": "2024-05-01",
+                    "datePosted": "2027-01-02",
                     "employmentType": "FULL_TIME",
                     "hiringOrganization": {
                         "@type": "Organization",
